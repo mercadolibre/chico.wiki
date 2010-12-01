@@ -1,0 +1,4 @@
+Welcome to the chico wiki!
+
+Chico-UI es un proyecto opensource que propone una solución de MercadoLibre que agrupa los Componentes y widgets desarrollados por GMP disponibles para usar. Su Diseño es simple y esta desarrollado con tecnologías abiertas de la web: HTML, JavaScript y CSS. Existe una demo en el cloud de MercadoLibre.
+Utiliza algunas características de HTML5 y CSS3, provee métodos de compatibilidad en navegadores de grado-c con jQuery y otros artilugios.

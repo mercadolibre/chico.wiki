@@ -1,3 +1,5 @@
+# Chico UI
+
 Welcome to the chico wiki!
 
 MercadoLibre's a big and complex web site with a lot of needs.

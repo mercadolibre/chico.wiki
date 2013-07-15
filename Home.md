@@ -8,4 +8,4 @@ So we had to find a way to unify the process and guarantee design pattern and us
 
 * [Releases](http://blog.chico-ui.com.ar/tagged/Release_Notes)
 * [Issues](https://github.com/mercadolibre/chico/issues)
-* [Upgrade Guide](https://github.com/mercadolibre/chico/wiki/Chico-1.0-Upgrade-Guide)
+* [Upgrade Guide](https://github.com/mercadolibre/chico/wiki/Upgrade-Guide)

@@ -88,5 +88,4 @@ The viewport has been redesigned to ease viewport management.
 * Added `refresh()` method.
 * Added `EventEmitter` methods: `on()`, `once()`, `off()`, `emit()`.
 
-## Accordion (removed)
 ## Blink (removed)

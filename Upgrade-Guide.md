@@ -8,7 +8,7 @@
 * Removed `reposition` option.
 * Added `positioned` option.
 * Added `refresh()` method (standalone version).
-* Removed `position('refresh')` from widgets; use `refreshPosition()`.
+* Removed `position('refresh')` from [Popovers](#popover); use `refreshPosition()`.
 
 **Old:**
 ```js

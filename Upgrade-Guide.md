@@ -6,6 +6,7 @@
 * Removed `ch.events` object.
 * Removed `ch.keyboard` object.
 * Removed `ch.version` property.
+* Removed `ch.instances` collection.
 
 ### ch.support
 * Removed `ch.support.fixed`.
@@ -13,6 +14,15 @@
 * Added `ch.support.touch`.
 
 ### ch.util
+* Removed `ch.util.hasOwn()` method.
+* Removed `ch.util.inDom()` method.
+* Removed `ch.util.index` property.
+* Removed `ch.util.isSelector()` method.
+* Removed `ch.util.isTag()` method.
+* Removed `ch.util.use()` method.
+* Added `ch.util.getOffset(el)` method.
+* Added `ch.util.getOuterDimensions(el)` method.
+* Added `ch.util.getScroll(el)` method.
 
 ## Positioner
 * Removed `reposition` option.
@@ -59,3 +69,5 @@ The viewport has been redesigned to ease viewport management.
 * Added `isVisible()` method.
 * Added `refresh()` method.
 * Added `EventEmitter` methods: `on()`, `once()`, `off()`, `emit()`.
+
+## Accordion (removed)

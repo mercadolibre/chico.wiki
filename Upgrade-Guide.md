@@ -7,12 +7,12 @@
 * Removed `ch.keyboard` object.
 * Removed `ch.version` property.
 
-## Support
+### ch.support
 * Removed `ch.support.fixed`.
 * Added `ch.support.fx`.
 * Added `ch.support.touch`.
 
-## Util
+### ch.util
 
 ## Positioner
 * Removed `reposition` option.

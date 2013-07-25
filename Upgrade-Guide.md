@@ -94,7 +94,7 @@ The viewport has been redesigned to ease viewport management.
 * Added `ch.onscroll` event.
 
 ## Calendar
-* Removed `reset` method.
+* Removed `reset()` method.
 * Removed `element` property; use `$container`.
 * Removed `today()` method; use `getToday()`.
 * Removed `to()` method; use `setTo()`.

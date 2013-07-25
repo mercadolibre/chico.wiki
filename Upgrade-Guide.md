@@ -31,3 +31,6 @@ var positioned = new ch.Positioner({
     'positioned': 'fixed'
 });
 ```
+
+## Viewport (new)
+We build a component to ease viewport management. You can get the dimensions of the viewport, offset values, orientation, and beyond.

@@ -1,11 +1,18 @@
 # Upgrading from 0.x.x to 1.0 [WIP]
 
 ## Core (ch)
-* Removed `cache` object.
-* Removed `debug()` method.
-* Removed `events` object.
-* Removed `keyboard` object.
-* Removed `version` property.
+* Removed `ch.cache` object.
+* Removed `ch.debug()` method.
+* Removed `ch.events` object.
+* Removed `ch.keyboard` object.
+* Removed `ch.version` property.
+
+## Support
+* Removed `ch.support.fixed`.
+* Added `ch.support.fx`.
+* Added `ch.support.touch`.
+
+## Util
 
 ## Positioner
 * Removed `reposition` option.

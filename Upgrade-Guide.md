@@ -7,6 +7,8 @@
 * Removed `ch.instances` collection.
 * Removed `ch.blink` method.
 * Removed `ch.keyboard`; use `ch.shortcuts`.
+* Removed `ch.Controls` class.
+* Removed `ch.Floats` class; use `ch.Popover`.
 * Removed `ch.events`; use the followings properties:
   * `ch.onchangelayout`
   * `ch.onkeybackspace`
@@ -88,3 +90,22 @@ The viewport has been redesigned to ease viewport management.
 * Added `isVisible()` method.
 * Added `refresh()` method.
 * Added `EventEmitter` methods: `on()`, `once()`, `off()`, `emit()`.
+* Added `ch.onresize` event.
+* Added `ch.onscroll` event.
+
+## Calendar
+* Removed `reset` method.
+* Removed `element` property; use `$container`.
+* Removed `today()` method; use `getToday()`.
+* Removed `to()` method; use `setTo()`.
+* Removed `from()` method; use `setFrom()`.
+* Removed `next()` method; use `nextMonth()` or `nextYear()` methods.
+* Removed `prev()` method; use `prevMonth()` or `prevYear()` methods.
+* Added `require()` method.
+* Added `destroy()` method.
+* Added `enable()` method.
+* Added `disable()` method.
+* Added `nextmonth` event.
+* Added `nextyear` event.
+* Added `prevmonth` event.
+* Added `prevyear` event.

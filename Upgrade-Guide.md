@@ -33,15 +33,15 @@ var positioned = new ch.Positioner({
 ```
 
 ## Viewport
-The viewport has been redesigned to ease viewport management. You can get the dimensions of the viewport, offset values, orientation, and beyond.
+The viewport has been redesigned to ease viewport management.
 
-* Removed element option; use $el.
-* Removed getOffset() method; use calculateOffset().
-* Removed getSize() method; use calculateDimensions().
-* Removed getPosition() method; use offsetTop, offsetBottom, offsetRight and offsetLeft options.
-* Added calculateOrientation() method.
-* Added orientation option.
-* Added inViewport() method.
-* Added isVisible() method.
-* Added refresh() method.
-* Added EventEmitter methods: on(), once(), off(), emit().
+* Removed `element` option; use `$el`.
+* Removed `getOffset()` method; use `calculateOffset()`.
+* Removed `getSize()` method; use `calculateDimensions()`.
+* Removed `getPosition()` method; use `offsetTop`, `offsetBottom`, `offsetRight` or `offsetLeft` options.
+* Added `calculateOrientation()` method.
+* Added `orientation` option.
+* Added `inViewport()` method.
+* Added `isVisible()` method.
+* Added `refresh()` method.
+* Added `EventEmitter` methods: `on()`, `once()`, `off()`, `emit()`.

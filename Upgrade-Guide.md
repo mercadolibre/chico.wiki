@@ -1,11 +1,11 @@
 # Upgrading from 0.x.x to 1.0 [WIP]
 
 ## Core (ch)
-* cache (removed)
-* debug (removed)
-* events (removed)
-* keyboard (removed)
-* version (removed)
+* `cache` (removed)
+* `debug` (removed)
+* `events` (removed)
+* `keyboard` (removed)
+* `version` (removed)
 
 ## Positioner
 * Removed `element` option; use `target`.

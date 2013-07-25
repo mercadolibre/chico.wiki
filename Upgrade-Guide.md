@@ -1,24 +1,33 @@
 # Upgrading from 0.x.x to 1.0 [WIP]
 
 ## Positioner
+* Removed `element` option; use `target`.
+* Removed `context` option; use `reference`.
 * Removed `points` option; use `side` and `align`. 
 * Removed `offset` option; use `offsetX` and `offsetY`.
 * Removed `reposition` option.
-* Removed `element` option; use `target`.
-* Removed `context` option; use `reference`.
 * Added `positioned` option.
 * Added `refresh()` method (standalone version).
 * Added `refreshPosition()` method to use from `widgets`.
 
 **Old:**
 ```js
-// code here.
+var positioned = new ch.Positioner({
+    'element': '#element3',
+    'context': '#context3',
+    'points': 'lt rt',
+    'offset': '10 0'
+});
 ```
 **New:**
 ```js
-// code here.
+var positioned = new ch.Positioner({
+    'target': $('#some-element'),
+    'reference': $('#another-element'),
+    'offsetX': 10,
+    'offsetY': 0,
+    'side': 'center',
+    'align': 'center',
+    'positioned': 'fixed'
+});
 ```
-```js
-// code here.
-```
-

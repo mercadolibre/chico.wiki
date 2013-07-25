@@ -5,6 +5,7 @@
 * Removed `ch.debug()` method.
 * Removed `ch.version` property.
 * Removed `ch.instances` collection.
+* Removed `ch.blink` method.
 * Removed `ch.keyboard`; use `ch.shortcuts`.
 * Removed `ch.events`; use the followings properties:
   * `ch.onchangelayout`
@@ -87,5 +88,3 @@ The viewport has been redesigned to ease viewport management.
 * Added `isVisible()` method.
 * Added `refresh()` method.
 * Added `EventEmitter` methods: `on()`, `once()`, `off()`, `emit()`.
-
-## Blink (removed)

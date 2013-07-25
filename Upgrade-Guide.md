@@ -3,10 +3,28 @@
 ## Core (ch)
 * Removed `ch.cache` object.
 * Removed `ch.debug()` method.
-* Removed `ch.events` object.
-* Removed `ch.keyboard` object.
 * Removed `ch.version` property.
 * Removed `ch.instances` collection.
+* Removed `ch.keyboard`; use `ch.shortcuts`.
+* Removed `ch.events`; use the followings properties:
+  * `ch.onchangelayout`
+  * `ch.onkeybackspace`
+  * `ch.onkeydownarrow`
+  * `ch.onkeyenter`
+  * `ch.onkeyesc`
+  * `ch.onkeyinput`
+  * `ch.onkeyleftarrow`
+  * `ch.onkeyrightarrow`
+  * `ch.onkeytab`
+  * `ch.onkeyuparrow`
+  * `ch.onpointerdown`
+  * `ch.onpointerenter`
+  * `ch.onpointerleave`
+  * `ch.onpointermove`
+  * `ch.onpointertap`
+  * `ch.onpointerup`
+  * `ch.onresize`
+  * `ch.onscroll`
 
 ### ch.support
 * Removed `ch.support.fixed`.

@@ -8,7 +8,7 @@
 * Removed `reposition` option.
 * Added `positioned` option.
 * Added `refresh()` method (standalone version).
-* Added `refreshPosition()` method to use from `widgets`.
+* Removed `position('refresh')` from widgets; use `refreshPosition()`.
 
 **Old:**
 ```js

@@ -1,18 +1,18 @@
 # Upgrading from 0.x.x to 1.0 [WIP]
 
 ## Core (ch)
-* `cache` (removed)
-* `debug` (removed)
-* `events` (removed)
-* `keyboard` (removed)
-* `version` (removed)
+* Removed `cache` object.
+* Removed `debug()` method.
+* Removed `events` object.
+* Removed `keyboard` object.
+* Removed `version` property.
 
 ## Positioner
+* Removed `reposition` option.
 * Removed `element` option; use `target`.
 * Removed `context` option; use `reference`.
 * Removed `points` option; use `side` and `align`. 
 * Removed `offset` option; use `offsetX` and `offsetY`.
-* Removed `reposition` option.
 * Added `positioned` option.
 * Added `refresh()` method (standalone version).
 * Removed `position('refresh')` from [Popovers](#popover); use `refreshPosition()`.

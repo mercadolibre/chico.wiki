@@ -203,7 +203,53 @@ $('#element').datePicker({
     'align': 'center'
 });
 ```
+## ch.Expandable
 
+### Options
+* Removed `open` option.
+* Added `toggle` option.
+* Added `content` option.
+* Added `container` option.
+
+#### Old
+```js
+$('#element').expandable({
+    'open': true
+});
+```
+#### New
+
+```js
+$('#element').expandable().show();
+
+// or
+
+$('#element').expandable({
+    'toggle': true,
+    'content': 'Some content!',
+    'container': $('#container')
+});
+```
+
+### Properties
+* Removed `element` property; use `$trigger`.
+* Removed `type` property; use `name`.
+* Added `$container` property.
+
+### Methods
+* Removed `isActive()` method; use `isShown()`.
+* Removed `trigger()` method; use `emit()`.
+* Added `listeners()` method.
+* Added `require()` method.
+* Added `destroy()` method.
+* Added `enable()` method.
+* Added `disable()` method.
+* Added `content()` method.
+
+### Events
+* Removed `contentLoad` event; use `contentdone`.
+* Removed `contentError` event; use `contenterror`.
+* Added `contentloading` event.
 ## ch.Tooltip
 ### Options
 * Removed `classes`; use `addClass`.

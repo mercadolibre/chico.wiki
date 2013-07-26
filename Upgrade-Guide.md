@@ -224,7 +224,7 @@ $('#element').expandable({
 
 The Tooltip has been redesigned to share most of its code (and its public API) with widgets with similar behavior.
 
-Also, we added the ability to instantiate a Tooltip without the need of an existent element usually implemented with an `<a>` tag:
+Also, we added the ability to instantiate a Tooltip without the need of an existent element (usually implemented with an `<a>` tag):
 
 #### Old
 ```js
@@ -296,16 +296,17 @@ $('#element').tooltip({
 * Added `disable()` method.
 * Added `listeners()` method.
 * Added `require()` method.
-* The `show()` method now can receive a new content as parameter:
+
+The `show()` method now can receive a new content as parameter:
 
 #### Old
 ```js
-foo.show('New content');
+foo.content('New content').show();
 ```
 
 #### New
 ```js
-foo.content('New content').show();
+foo.show('New content');
 ```
 
 ### Events

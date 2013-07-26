@@ -313,3 +313,45 @@ foo.show('New content');
 * Removed `contentLoad` event; use `contentdone`.
 * Removed `contentError` event; use `contenterror`.
 * Added `contentloading` event.
+
+## ch.Tabs
+
+### Options
+* Removed `onSelect` option; suscribe to the `select` event.
+* Removed `selected` option; use `shown`.
+
+#### Old
+```js
+$('#element').tabs({
+    'selected': 2
+});
+```
+#### New
+
+```js
+$('#element').tabs({
+    'shown': 2
+});
+```
+
+### Properties
+* Removed `element` property; use `$container`.
+* Removed `children` collection; use `tab`.
+* Removed `type` property; use `name`.
+* Added `$panel` property.
+* Added `$triggers` property.
+
+### Methods
+* Removed `isActive()` method; use `isShown()`.
+* Removed `trigger()` method; use `emit()`.
+* Removed `select()` method; use `show()`.
+* Added `listeners()` method.
+* Added `require()` method.
+* Added `destroy()` method.
+* Added `enable()` method.
+* Added `disable()` method.
+* Added `content()` method.
+* Added `getShown()` method.
+
+### Events
+* Added `select` event.

@@ -184,11 +184,11 @@ $('#element').datePicker({
 
 ### Options
 * Removed `open` option.
+* Removed `onShow` option; suscribe to the `show` event.
+* Removed `onHide` option; suscribe to the `hide` event.
 * Added `toggle` option.
 * Added `content` option.
 * Added `container` option.
-* Removed `onShow` option; suscribe to the `show` event.
-* Removed `onHide` option; suscribe to the `hide` event.
 
 #### Old
 ```js

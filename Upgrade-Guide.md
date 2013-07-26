@@ -195,8 +195,8 @@ $('#element').datePicker({
     'to': '2012/12/25',
     'monthsNames': ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'],
     'weekdays': ['Su', 'Mo', 'Tu', 'We', 'Thu', 'Fr', 'Sa'],
+    'hiddenby': 'pointers-only',
     'side': 'bottom',
-    'align': 'center',
-    'hiddenby': 'pointers-only'
+    'align': 'center'
 });
 ```

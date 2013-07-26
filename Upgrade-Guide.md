@@ -170,3 +170,33 @@ The viewport has been redesigned to ease viewport management.
 * Added `next` event.
 * Added `prev` event.
 * Added `reset` event.
+
+### Examples
+
+#### Old
+```js
+$('#node').datePicker({
+    'format': 'MM/DD/YYYY',
+    'selected': '2011/12/25',
+    'from': '2010/12/25',
+    'to': '2012/12/25',
+    'monthsNames': ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'],
+    'weekdays': ['Su', 'Mo', 'Tu', 'We', 'Thu', 'Fr', 'Sa'],
+    'closable': 'click',
+    'points': 'lt lt'
+});
+```
+#### New
+```js
+$('#node').datePicker({
+    'format': 'MM/DD/YYYY',
+    'selected': '2011/12/25',
+    'from': '2010/12/25',
+    'to': '2012/12/25',
+    'monthsNames': ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'],
+    'weekdays': ['Su', 'Mo', 'Tu', 'We', 'Thu', 'Fr', 'Sa'],
+    'side': 'bottom',
+    'align': 'center',
+    'hiddenby': 'pointers-only'
+});
+```

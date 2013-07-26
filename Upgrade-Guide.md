@@ -222,54 +222,35 @@ $('#element').expandable({
 
 ## ch.Tooltip
 
-### Options
-* Removed `classes`; use `addClass`.
-* Removed `points`; use `side` and `align`.
-* Removed `offset`; use `offsetX` and `offsetY`.
-* Update `fx:Boolean`; use `fx:Boolean || String`.
-* Update `width:Number || String`; use `width:String`.
-* Update `height:Number || String`; use `height:String`.
-* Added `positioned`.
-* Added `waiting`.
-* Added `shownby`.
-* Added `hiddenby`.
+The Tooltip has been redesigned to share most of its code (and its public API) with widgets with similar behavior.
 
-### Properties
-* Removed `element`; use `$trigger`.
-* Removed `type`; use `name`.
-* Added `$container`.
+Also, we added the ability to instantiate a Tooltip without the need of an existent element usually implemented with an `<a>` tag:
 
-### Methods
-* Removed `closable()`.
-* Removed `trigger()`; use `emit()`.
-* Removed `isActive()`; use `isShown()`.
-* Removed `position()`; use `refreshPosition()`.
-* Update `width(Number || String)`; use `width(String)`.
-* Update `height(Number || String)`; use `height(String)`.
-* Added `init()`.
-* Added `destroy()`.
-* Added `disable()`.
-* Added `enable()`.
-* Added `listeners()`.
-* Added `require()`.
-
-### Events
-* Removed `contentload`; use `contentdone`.
-
-### Examples
 #### Old
 ```js
-var tooltip = $('<a href="#">').tooltip();
+$('<a>').tooltip();
 ```
 
 #### New
 ```js
-var tooltip = $.tooltip();
+$.tooltip();
 ```
+
+### Options
+* Removed `classes` option; use `addClass`.
+* Removed `points` option; use `side` and `align`.
+* Removed `offset` option; use `offsetX` and `offsetY`.
+* Update `fx:Boolean` option; use `fx:Boolean || String`.
+* Update `width:Number || String` option; use `width:String`.
+* Update `height:Number || String` option; use `height:String`.
+* Added `positioned` option.
+* Added `waiting` option.
+* Added `shownby` option.
+* Added `hiddenby` option.
 
 #### Old
 ```js
-var tooltip = $('selector').tooltip({
+$('#element').tooltip({
     'classes': 'test',
     'points': 'lt lb',
     'offset': '0 10',
@@ -281,7 +262,7 @@ var tooltip = $('selector').tooltip({
 
 #### New
 ```js
-var tooltip = $('selector').tooltip({
+$('#element').tooltip({
     'addClass': 'test',
     'side': 'bottom',
     'align': 'left',
@@ -296,3 +277,38 @@ var tooltip = $('selector').tooltip({
     'hiddenby': 'mouseleave'
 });
 ```
+
+### Properties
+* Removed `element` property; use `$trigger`.
+* Removed `type` property; use `name`.
+* Added `$container` property.
+
+### Methods
+* Removed `closable()` method.
+* Removed `trigger()` method; use `emit()`.
+* Removed `isActive()` method; use `isShown()`.
+* Removed `position()` method; use `refreshPosition()`.
+* Update `width(Number || String)` method; use `width(String)`.
+* Update `height(Number || String)` method; use `height(String)`.
+* Added `init()` method.
+* Added `enable()` method.
+* Added `destroy()` method.
+* Added `disable()` method.
+* Added `listeners()` method.
+* Added `require()` method.
+* The `show()` method now can receive a new content as parameter:
+
+#### Old
+```js
+foo.show('New content');
+```
+
+#### New
+```js
+foo.content('New content').show();
+```
+
+### Events
+* Removed `contentLoad` event; use `contentdone`.
+* Removed `contentError` event; use `contenterror`.
+* Added `contentloading` event.

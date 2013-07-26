@@ -494,3 +494,39 @@ $('#element').tabs({
 * Removed `contentError` event; use `contenterror`.
 * Added contentloading event.
 * Added `select` event.
+
+## ch.Menu
+
+### Options
+* Removed `onSelect` option; suscribe to the `select` event.
+* Removed `selected` option; use `shown`.
+
+#### Old
+```js
+$('#element').menu({
+    'selected': 2
+});
+```
+#### New
+
+```js
+$('#element').menu({
+    'shown': 2
+});
+```
+
+### Properties
+* Removed `element` property; use `$container`.
+* Removed `type` property; use `name`.
+* Added `fold` collection.
+
+### Methods
+* Removed `trigger()` method; use `emit()`.
+* Removed `select()` method; use `show()`.
+* Added `listeners()` method.
+* Added `require()` method.
+* Added `destroy()` method.
+* Added `enable()` method.
+* Added `disable()` method.
+* Added `content()` method.
+* Added `hide()` method.

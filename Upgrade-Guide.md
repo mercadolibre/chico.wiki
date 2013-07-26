@@ -206,43 +206,39 @@ $('#element').datePicker({
 
 ## ch.Tooltip
 ### Options
-Removed `aria`;
-Removed `classes`; use `addClass`.
-Removed `points`; use `side` and `align`.
-Removed `offset`; use `offsetX` and `offsetY`.
-Update `fx:Boolean`; use `fx:Boolean || String`.
-Update `width:Number || String`; use `width:String`.
-Update `height:Number || String`; use `height:String`.
-Added `positioned`.
-Added `waiting`.
-Added `shownby`.
-Added `hiddenby`.
+* Removed `aria`;
+* Removed `classes`; use `addClass`.
+* Removed `points`; use `side` and `align`.
+* Removed `offset`; use `offsetX` and `offsetY`.
+* Update `fx:Boolean`; use `fx:Boolean || String`.
+* Update `width:Number || String`; use `width:String`.
+* Update `height:Number || String`; use `height:String`.
+* Added `positioned`.
+* Added `waiting`.
+* Added `shownby`.
+* Added `hiddenby`.
 
 ### Properties
-Removed `element`; use `$trigger`.
-Removed `type`; use `name`.
-Added `$container`.
+* Removed `element`; use `$trigger`.
+* Removed `type`; use `name`.
+* Added `$container`.
 
 ### Methods
-Removed `closable()`.
-Removed `trigger()`; use `emit()`.
-Removed `isActive()`; use `isShown()`.
-Removed `position()`; use `refreshPosition()`.
-Update `width(Number || String)`; use `width(String)`.
-Update `height(Number || String)`; use `height(String)`.
-Added `init()`.
-Added `destroy()`.
-Added `disable()`.
-Added `enable()`.
-Added `listeners()`.
-Added `require()`.
+* Removed `closable()`.
+* Removed `trigger()`; use `emit()`.
+* Removed `isActive()`; use `isShown()`.
+* Removed `position()`; use `refreshPosition()`.
+* Update `width(Number || String)`; use `width(String)`.
+* Update `height(Number || String)`; use `height(String)`.
+* Added `init()`.
+* Added `destroy()`.
+* Added `disable()`.
+* Added `enable()`.
+* Added `listeners()`.
+* Added `require()`.
 
 ### Events
-Removed xxx.
-Removed `contentload`; use `contentdone`.
-Added xxx.
-
-contenterror
+* Removed `contentload`; use `contentdone`.
 
 ### Examples
 #### Old

@@ -86,9 +86,9 @@ new ch.Positioner({
 ## ch.Viewport
 The viewport has been redesigned to ease viewport management.
 
-### Options
-* Removed `element` option; use `$el`.
-* Added `orientation` option.
+### Properties
+* Removed `element` property; use `$el`.
+* Added `orientation` property.
 
 ### Methods
 * Removed `getOffset()` method; use `calculateOffset()`.

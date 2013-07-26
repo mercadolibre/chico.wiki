@@ -89,6 +89,11 @@ The viewport has been redesigned to ease viewport management.
 ## ch.Calendar
 
 ### Properties
+* Removed `onSelect` option; suscribe to the `select` event.
+* Removed `onNextMonth` option; suscribe to the `nextmonth` event.
+* Removed `onPrevMonth` option; suscribe to the `prevmonth` event.
+* Removed `onNextYear` option; suscribe to the `nextyear` event.
+* Removed `onPrevYear` option; suscribe to the `prevyear` event.
 * Removed `type` property; use `name`.
 * Removed `element` property; use `$container`.
 

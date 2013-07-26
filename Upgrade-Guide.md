@@ -318,6 +318,8 @@ foo.show('New content');
 
 ### Options
 * Removed `onSelect` option; suscribe to the `select` event.
+* Removed `onContentLoad` option; suscribe to the `contentdone` event.
+* Removed `onContentError` option; suscribe to the `contenterror` event.
 * Removed `selected` option; use `shown`.
 
 #### Old

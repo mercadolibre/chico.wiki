@@ -63,7 +63,7 @@
 
 #### Old
 ```js
-var positioned = new ch.Positioner({
+new ch.Positioner({
     'element': '#element',
     'context': '#context',
     'points': 'lt rt',
@@ -72,7 +72,7 @@ var positioned = new ch.Positioner({
 ```
 #### New
 ```js
-var positioned = new ch.Positioner({
+new ch.Positioner({
     'target': $('#element'),
     'reference': $('#reference'),
     'offsetX': 10,

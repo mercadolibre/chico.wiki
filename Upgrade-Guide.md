@@ -203,3 +203,89 @@ $('#element').datePicker({
     'align': 'center'
 });
 ```
+
+## ch.Tooltip
+### Options
+Removed `aria`;
+Removed `classes`; use `addClass`.
+Removed `points`; use `side` and `align`.
+Removed `offset`; use `offsetX` and `offsetY`.
+Update `fx:Boolean`; use `fx:Boolean || String`.
+Update `width:Number || String`; use `width:String`.
+Update `height:Number || String`; use `height:String`.
+Added `positioned`.
+Added `waiting`.
+Added `shownby`.
+Added `hiddenby`.
+
+### Properties
+Removed `element`; use `$trigger`.
+Removed `type`; use `name`.
+Added `$container`.
+
+### Methods
+Removed `closable()`.
+Removed `trigger()`; use `emit()`.
+Removed `isActive()`; use `isShown()`.
+Removed `position()`; use `refreshPosition()`.
+Update `width(Number || String)`; use `width(String)`.
+Update `height(Number || String)`; use `height(String)`.
+Added `init()`.
+Added `destroy()`.
+Added `disable()`.
+Added `enable()`.
+Added `listeners()`.
+Added `require()`.
+
+### Events
+Removed xxx.
+Removed `contentload`; use `contentdone`.
+Added xxx.
+
+contenterror
+
+### Examples
+#### Old
+```js
+var tooltip = $('selector').tooltip({
+    'aria': {
+        'role': 'tooltip',
+        'identifier': 'aria-describedby'
+    },
+    'classes': 'test',
+    'points': 'lt lb',
+    'offset': '0 10',
+    'fx': true,
+    'width': 100,
+    'height': 50,
+    'close': ''
+});
+```
+
+#### New
+```js
+var tooltip = $('selector').tooltip({
+    'addClass': 'test',
+    'side': 'bottom',
+    'align': 'left',
+    'offsetX': 0,
+    'offsetY': 10,
+    'fx': 'fadeIn',
+    'width': '100px',
+    'height': '50px',
+    'positioned': 'absolute',
+    'waiting': '<div class="ch-loading ch-loading-centered"></div>',
+    'shownby': 'mouseenter',
+    'hiddenby': 'mouseleave'
+});
+```
+
+#### Old
+```js
+var tooltip = $('<a href="#">').tooltip();
+```
+
+#### New
+```js
+var tooltip = $.tooltip();
+```

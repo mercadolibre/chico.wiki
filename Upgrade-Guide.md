@@ -98,7 +98,7 @@ The viewport has been redesigned to ease viewport management.
 * Added `inViewport()` method.
 * Added `isVisible()` method.
 * Added `refresh()` method.
-* Added `ch.EventEmitter` methods: `on()`, `once()`, `off()`, `emit()`.
+* Added `ch.EventEmitter` methods: `on()`, `once()`, `off()`, `emit()`, `listener()`.
 
 ### Events
 * Added `ch.onresize` event.
@@ -117,6 +117,7 @@ The viewport has been redesigned to ease viewport management.
 * Removed `next()` method; use `nextMonth()` or `nextYear()` methods.
 * Removed `prev()` method; use `prevMonth()` or `prevYear()` methods.
 * Removed `trigger()` method; use `emit()`.
+* Added `listeners()` method.
 * Added `require()` method.
 * Added `destroy()` method.
 * Added `enable()` method.
@@ -136,6 +137,8 @@ The viewport has been redesigned to ease viewport management.
 
 ### Methods
 * Removed `trigger()` method; use `emit()`.
+* Added `listeners()` method.
+* Added `require()` method.
 * Added `destroy()` method.
 * Added `enable()` method.
 * Added `disable()` method.
@@ -155,6 +158,7 @@ The viewport has been redesigned to ease viewport management.
 
 ### Methods
 * Removed `trigger()` method; use `emit()`.
+* Added `listeners()` method.
 * Added `require()` method.
 * Added `destroy()` method.
 * Added `enable()` method.

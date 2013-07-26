@@ -107,6 +107,7 @@ The viewport has been redesigned to ease viewport management.
 ## ch.Calendar
 
 ### Properties
+* Removed `type` property; use `name`.
 * Removed `element` property; use `$container`.
 
 ### Methods
@@ -132,6 +133,7 @@ The viewport has been redesigned to ease viewport management.
 ## ch.Countdown
 
 ### Properties
+* Removed `type` property; use `name`.
 * Removed `element` property; use `$trigger`.
 * Added `$container` property.
 
@@ -153,6 +155,7 @@ The viewport has been redesigned to ease viewport management.
 * Removed `closable` option; use `hiddenby`.
 
 ### Properties
+* Removed `type` property; use `name`.
 * Removed `element` property; use `$field`.
 * Added `$trigger` property.
 

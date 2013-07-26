@@ -250,7 +250,9 @@ $('#element').expandable({
 * Removed `contentLoad` event; use `contentdone`.
 * Removed `contentError` event; use `contenterror`.
 * Added `contentloading` event.
+
 ## ch.Tooltip
+
 ### Options
 * Removed `classes`; use `addClass`.
 * Removed `points`; use `side` and `align`.

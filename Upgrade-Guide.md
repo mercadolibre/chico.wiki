@@ -9,25 +9,7 @@
 * Removed `ch.keyboard`; use `ch.shortcuts`.
 * Removed `ch.Controls` class.
 * Removed `ch.Floats` class; use `ch.Popover`.
-* Removed `ch.events`; use the followings properties:
-  * `ch.onchangelayout`
-  * `ch.onkeybackspace`
-  * `ch.onkeydownarrow`
-  * `ch.onkeyenter`
-  * `ch.onkeyesc`
-  * `ch.onkeyinput`
-  * `ch.onkeyleftarrow`
-  * `ch.onkeyrightarrow`
-  * `ch.onkeytab`
-  * `ch.onkeyuparrow`
-  * `ch.onpointerdown`
-  * `ch.onpointerenter`
-  * `ch.onpointerleave`
-  * `ch.onpointermove`
-  * `ch.onpointertap`
-  * `ch.onpointerup`
-  * `ch.onresize`
-  * `ch.onscroll`
+* Removed `ch.events`; use the followings properties: `ch.onchangelayout`, `ch.onkeybackspace`, `ch.onkeydownarrow`, `ch.onkeyenter`, `ch.onkeyesc`, `ch.onkeyinput`, `ch.onkeyleftarrow`, `ch.onkeyrightarrow`, `ch.onkeytab`, `ch.onkeyuparrow`, `ch.onpointerdown`, `ch.onpointerenter`, `ch.onpointerleave`, `ch.onpointermove`, `ch.onpointertap`, `ch.onpointerup`, `ch.onresize`, `ch.onscroll`
 
 ### ch.support
 * Removed `ch.support.fixed`.

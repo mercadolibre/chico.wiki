@@ -45,17 +45,23 @@
 * Added `ch.util.getOuterDimensions(el)` method.
 * Added `ch.util.getScroll(el)` method.
 
-## Positioner
+## ch.Positioner
+
+### Options
 * Removed `reposition` option.
 * Removed `element` option; use `target`.
 * Removed `context` option; use `reference`.
 * Removed `points` option; use `side` and `align`. 
 * Removed `offset` option; use `offsetX` and `offsetY`.
 * Added `positioned` option.
+
+### Methods
 * Added `refresh()` method (standalone version).
 * Removed `position('refresh')` from [Popovers](#popover); use `refreshPosition()`.
 
-**Old:**
+### Example
+
+#### Old
 ```js
 var positioned = new ch.Positioner({
     'element': '#element3',
@@ -64,7 +70,7 @@ var positioned = new ch.Positioner({
     'offset': '10 0'
 });
 ```
-**New:**
+#### New
 ```js
 var positioned = new ch.Positioner({
     'target': $('#some-element'),
@@ -77,25 +83,34 @@ var positioned = new ch.Positioner({
 });
 ```
 
-## Viewport
+## ch.Viewport
 The viewport has been redesigned to ease viewport management.
 
+### Options
 * Removed `element` option; use `$el`.
+* Added `orientation` option.
+
+### Methods
 * Removed `getOffset()` method; use `calculateOffset()`.
 * Removed `getSize()` method; use `calculateDimensions()`.
 * Removed `getPosition()` method; use `offsetTop`, `offsetBottom`, `offsetRight` or `offsetLeft` options.
 * Added `calculateOrientation()` method.
-* Added `orientation` option.
 * Added `inViewport()` method.
 * Added `isVisible()` method.
 * Added `refresh()` method.
-* Added `EventEmitter` methods: `on()`, `once()`, `off()`, `emit()`.
+* Added `ch.EventEmitter` methods: `on()`, `once()`, `off()`, `emit()`.
+
+### Events
 * Added `ch.onresize` event.
 * Added `ch.onscroll` event.
 
-## Calendar
-* Removed `reset()` method.
+## ch.Calendar
+
+### Properties
 * Removed `element` property; use `$container`.
+
+### Methods
+* Removed `reset()` method.
 * Removed `today()` method; use `getToday()`.
 * Removed `to()` method; use `setTo()`.
 * Removed `from()` method; use `setFrom()`.
@@ -106,16 +121,48 @@ The viewport has been redesigned to ease viewport management.
 * Added `destroy()` method.
 * Added `enable()` method.
 * Added `disable()` method.
+
+### Events
 * Added `nextmonth` event.
 * Added `nextyear` event.
 * Added `prevmonth` event.
 * Added `prevyear` event.
 
-## Countdown
+## ch.Countdown
+
+### Properties
 * Removed `element` property; use `$trigger`.
-* Removed `trigger()` method; use `emit()`.
 * Added `$container` property.
+
+### Methods
+* Removed `trigger()` method; use `emit()`.
 * Added `destroy()` method.
 * Added `enable()` method.
 * Added `disable()` method.
+
+### Events
 * Added `exceeded` event.
+
+## ch.DatePicker
+
+### Options
+* Removed `points` option; use `side` and `align`.
+* Removed `closable` option; use `hiddenby`.
+
+### Properties
+* Removed `element` property; use `$field`.
+* Added `$trigger` property.
+
+### Methods
+* Removed `trigger()` method; use `emit()`.
+* Added `require()` method.
+* Added `destroy()` method.
+* Added `enable()` method.
+* Added `disable()` method.
+
+### Events
+* Added `show` event.
+* Added `hide` event.
+* Added `next` event.
+* Added `prev` event.
+* Added `reset` event.

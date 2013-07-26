@@ -247,6 +247,10 @@ $.tooltip();
 ```
 
 ### Options
+* Removed `onShow` option; suscribe to the `show` event.
+* Removed `onHide` option; suscribe to the `hide` event.
+* Removed `onContentLoad` option; suscribe to the `contentdone` event.
+* Removed `onContentError` option; suscribe to the `contenterror` event.
 * Removed `classes` option; use `addClass`.
 * Removed `points` option; use `side` and `align`.
 * Removed `offset` option; use `offsetX` and `offsetY`.
@@ -306,6 +310,126 @@ $('#element').tooltip({
 * Added `disable()` method.
 * Added `listeners()` method.
 * Added `require()` method.
+
+The `show()` method now can receive a new content as parameter:
+
+#### Old
+```js
+foo.content('New content').show();
+```
+
+#### New
+```js
+foo.show('New content');
+```
+
+### Events
+* Removed `contentLoad` event; use `contentdone`.
+* Removed `contentError` event; use `contenterror`.
+* Added `contentloading` event.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+## ch.Layer
+
+The Layer has been redesigned to share most of its code (and its public API) with widgets with similar behavior.
+
+Also, we added the ability to instantiate a Layer without the need of an existent element (usually implemented with an `<a>` tag):
+
+#### Old
+```js
+$('<a>').layer();
+```
+
+#### New
+```js
+$.layer();
+```
+
+### Options
+* Removed `onShow` option; suscribe to the `show` event.
+* Removed `onHide` option; suscribe to the `hide` event.
+* Removed `onContentLoad` option; suscribe to the `contentdone` event.
+* Removed `onContentError` option; suscribe to the `contenterror` event.
+* Removed `classes` option; use `addClass`.
+* Removed `points` option; use `side` and `align`.
+* Removed `offset` option; use `offsetX` and `offsetY`.
+* Removed `event` option; use `shownby`.
+* Removed `closable` option; use `hiddenby`.
+* Removed `closeButton` option; the close button appears with `'hiddenby': 'button-only'` or `'hiddenby': 'all'` options.
+* Update `fx:Boolean` option; use `fx:Boolean || String`.
+* Update `width:Number || String` option; use `width:String`.
+* Update `height:Number || String` option; use `height:String`.
+* Added `positioned` option.
+* Added `waiting` option.
+
+#### Old
+```js
+$('#element').layer({
+    'classes': 'test',
+    'points': 'lt lb',
+    'offset': '0 10',
+    'event': 'click',
+    'closable': 'button',
+    'closeButton': true,
+    'fx': true,
+    'width': 100,
+    'height': 50
+});
+```
+
+#### New
+```js
+$('#element').layer({
+    'addClass': 'test',
+    'side': 'bottom',
+    'align': 'left',
+    'offsetX': 0,
+    'offsetY': 10,
+    'shownby': 'mouseenter',
+    'hiddenby': 'button-only',
+    'fx': 'fadeIn',
+    'width': '100px',
+    'height': '50px',
+    'positioned': 'absolute',
+    'waiting': '<div class="ch-loading ch-loading-centered"></div>'
+});
+```
+
+### Properties
+* Removed `element` property; use `$trigger`.
+* Removed `type` property; use `name`.
+* Added `$container` property.
+
+### Methods
+* Removed `closable()` method.
+* Removed `trigger()` method; use `emit()`.
+* Removed `isActive()` method; use `isShown()`.
+* Removed `position()` method; use `refreshPosition()`.
+* Update `width(Number || String)` method; use `width(String)`.
+* Update `height(Number || String)` method; use `height(String)`.
+* Added `init()` method.
+* Added `enable()` method.
+* Added `destroy()` method.
+* Added `disable()` method.
+* Added `listeners()` method.
+* Added `require()` method.
+* Added `constructor()` method.
 
 The `show()` method now can receive a new content as parameter:
 

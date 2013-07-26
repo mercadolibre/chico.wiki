@@ -64,8 +64,8 @@
 #### Old
 ```js
 var positioned = new ch.Positioner({
-    'element': '#element3',
-    'context': '#context3',
+    'element': '#element',
+    'context': '#context',
     'points': 'lt rt',
     'offset': '10 0'
 });
@@ -73,8 +73,8 @@ var positioned = new ch.Positioner({
 #### New
 ```js
 var positioned = new ch.Positioner({
-    'target': $('#some-element'),
-    'reference': $('#another-element'),
+    'target': $('#element'),
+    'reference': $('#reference'),
     'offsetX': 10,
     'offsetY': 0,
     'side': 'center',
@@ -175,7 +175,7 @@ The viewport has been redesigned to ease viewport management.
 
 #### Old
 ```js
-$('#node').datePicker({
+$('#element').datePicker({
     'format': 'MM/DD/YYYY',
     'selected': '2011/12/25',
     'from': '2010/12/25',
@@ -188,7 +188,7 @@ $('#node').datePicker({
 ```
 #### New
 ```js
-$('#node').datePicker({
+$('#element').datePicker({
     'format': 'MM/DD/YYYY',
     'selected': '2011/12/25',
     'from': '2010/12/25',

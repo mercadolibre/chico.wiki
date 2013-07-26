@@ -101,6 +101,7 @@ The viewport has been redesigned to ease viewport management.
 * Removed `from()` method; use `setFrom()`.
 * Removed `next()` method; use `nextMonth()` or `nextYear()` methods.
 * Removed `prev()` method; use `prevMonth()` or `prevYear()` methods.
+* Removed `trigger()` method; use `emit()`.
 * Added `require()` method.
 * Added `destroy()` method.
 * Added `enable()` method.
@@ -109,3 +110,12 @@ The viewport has been redesigned to ease viewport management.
 * Added `nextyear` event.
 * Added `prevmonth` event.
 * Added `prevyear` event.
+
+## Countdown
+* Removed `element` property; use `$trigger`.
+* Removed `trigger()` method; use `emit()`.
+* Added `$container` property.
+* Added `destroy()` method.
+* Added `enable()` method.
+* Added `disable()` method.
+* Added `exceeded` event.

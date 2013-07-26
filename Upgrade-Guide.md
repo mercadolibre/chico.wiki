@@ -133,6 +133,7 @@ The viewport has been redesigned to ease viewport management.
 ## ch.DatePicker
 
 ### Options
+* Removed `onSelect` option; suscribe to the `select` event.
 * Removed `points` option; use `side` and `align`.
 * Removed `closable` option; use `hiddenby`.
 

@@ -206,7 +206,6 @@ $('#element').datePicker({
 
 ## ch.Tooltip
 ### Options
-* Removed `aria`.
 * Removed `classes`; use `addClass`.
 * Removed `points`; use `side` and `align`.
 * Removed `offset`; use `offsetX` and `offsetY`.
@@ -254,17 +253,12 @@ var tooltip = $.tooltip();
 #### Old
 ```js
 var tooltip = $('selector').tooltip({
-    'aria': {
-        'role': 'tooltip',
-        'identifier': 'aria-describedby'
-    },
     'classes': 'test',
     'points': 'lt lb',
     'offset': '0 10',
     'fx': true,
     'width': 100,
-    'height': 50,
-    'close': ''
+    'height': 50
 });
 ```
 

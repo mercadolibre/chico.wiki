@@ -154,6 +154,22 @@ The viewport has been redesigned to ease viewport management.
 * Removed `points` option; use `side` and `align`.
 * Removed `closable` option; use `hiddenby`.
 
+#### Old
+```js
+$('#element').datePicker({
+    'closable': 'click',
+    'points': 'lt lt'
+});
+```
+#### New
+```js
+$('#element').datePicker({
+    'hiddenby': 'pointers-only',
+    'side': 'bottom',
+    'align': 'center'
+});
+```
+
 ### Properties
 * Removed `type` property; use `name`.
 * Removed `element` property; use `$field`.
@@ -174,35 +190,6 @@ The viewport has been redesigned to ease viewport management.
 * Added `prev` event.
 * Added `reset` event.
 
-### Examples
-
-#### Old
-```js
-$('#element').datePicker({
-    'format': 'MM/DD/YYYY',
-    'selected': '2011/12/25',
-    'from': '2010/12/25',
-    'to': '2012/12/25',
-    'monthsNames': ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'],
-    'weekdays': ['Su', 'Mo', 'Tu', 'We', 'Thu', 'Fr', 'Sa'],
-    'closable': 'click',
-    'points': 'lt lt'
-});
-```
-#### New
-```js
-$('#element').datePicker({
-    'format': 'MM/DD/YYYY',
-    'selected': '2011/12/25',
-    'from': '2010/12/25',
-    'to': '2012/12/25',
-    'monthsNames': ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'],
-    'weekdays': ['Su', 'Mo', 'Tu', 'We', 'Thu', 'Fr', 'Sa'],
-    'hiddenby': 'pointers-only',
-    'side': 'bottom',
-    'align': 'center'
-});
-```
 ## ch.Expandable
 
 ### Options

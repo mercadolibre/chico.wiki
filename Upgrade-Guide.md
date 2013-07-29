@@ -70,7 +70,7 @@ Tha ch.Content ability has been redesigned. We updated `content(options)` to `co
 
 ### Parameters
 * Added `content` parameter.
-    1. AJAX calls.
+    1. AJAX.
         ```js
         widget.content('http://www.some-url.com');
         ```
@@ -79,6 +79,7 @@ Tha ch.Content ability has been redesigned. We updated `content(options)` to `co
         widget.content('Some plain text.');
         ```
     3. Query Selectors.
+
         #### Old
         ```js
         widget.content('#element');

@@ -729,16 +729,7 @@ The `ch.Form` API has been redesigned to easy manipulation. Now, you have more c
     ```
 * Removed `beforeValidate` event.
 * Removed `afterValidate` event.
-* Removed `validate` event.
-* Removed `beforeValidate` event; use `beforevalidate`.
-* Added `success` event.
-
-    #### Old
-    ```js
-    form.on('validate', function () {...});
-    ```
-
-    #### New
+* Removed `validate` event; use `success`.
     ```js
     form.on('success', function (event) {
         event.preventDefault();
@@ -746,6 +737,7 @@ The `ch.Form` API has been redesigned to easy manipulation. Now, you have more c
         // Some code here!
     });
     ```
+* Removed `beforeValidate` event; use `beforevalidate`.
 * Added `error` event.
     ```js
     form.on('error', function (errors) {...});

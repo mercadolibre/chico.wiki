@@ -1,6 +1,6 @@
 # Upgrading from 0.x.x to 1.0.
 
-We wrote this guide to help you to upgrade from Chico 0.13.x to Chico 1.0.x. We organized all the changes by namespace and widgets.
+We wrote this guide to help you to upgrade from Chico UI 0.13.x to Chico UI 1.0.x. 
 
 Our APIs have been redesigned, following those goals:
 

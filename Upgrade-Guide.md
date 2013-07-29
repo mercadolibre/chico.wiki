@@ -1,6 +1,13 @@
 # Upgrading from 0.x.x to 1.0.
 
-We wrote this guide to assist in upgrading from Chico UI 0.13.x to Chico UI 1.0.x. We organized all changes by namespace and widget.
+We wrote this guide to help you to upgrade from Chico 0.13.x to Chico 1.0.x. We organized all the changes by namespace and widgets.
+
+Our APIs have been redesigned, following those goals:
+
+1. Reuse our code: Mobile + Desktop!
+2. Extend our widgets (using prototypal inheritance).
+3. Add performance improvements.
+4. Be Modular. Be Modular.
 
 ## Core (ch)
 * Removed `ch.cache` object.

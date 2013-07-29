@@ -1,3 +1,7 @@
+# Upgrading from 0.x.x to 1.0.
+
+We wrote this guide to assist in upgrading from Chico UI 0.13.x to Chico UI 1.0.x. We organized all changes by namespace and widget.
+
 ## Core (ch)
 * Removed `ch.cache` object.
 * Removed `ch.debug()` method.

@@ -156,36 +156,27 @@ The viewport has been redesigned to ease viewport management.
 
 ### Options
 * Removed `onSelect` option; suscribe to the `select` event.
-
-#### Old
-```js
-$('#element').datePicker({
-    'onSelect': function () {...}
-});
-```
-#### New
-```js
-datePicker.on('select', function () {...});
-```
-
+    ```js
+    datePicker.on('select', function () {...});
+    ```
 * Removed `points` option; use `side` and `align`.
 * Removed `closable` option; use `hiddenby`.
 
-#### Old
-```js
-$('#element').datePicker({
+    #### Old
+    ```js
+    $('#element').datePicker({
     'closable': 'click',
     'points': 'lt lt'
-});
-```
-#### New
-```js
-$('#element').datePicker({
+    });
+    ```
+    #### New
+    ```js
+    $('#element').datePicker({
     'hiddenby': 'pointers-only',
     'side': 'bottom',
     'align': 'center'
-});
-```
+    });
+    ```
 
 ### Properties
 * Removed `type` property; use `name`.
@@ -212,18 +203,9 @@ $('#element').datePicker({
 ### Options
 * Removed `open` option.
 * Removed `onShow` option; suscribe to the `show` event.
-
-#### Old
-```js
-$('#element').expandable({
-    'onSelect': function () {...}
-});
-```
-
-#### New
-```js
-datePicker.on('select', function () {...});
-```
+    ```js
+    expandable.on('show', function () {...});
+    ```
 
 * Removed `onHide` option; suscribe to the `hide` event.
 * Added `toggle` option.
@@ -384,19 +366,11 @@ $('#element').layer({
 * Removed `onContentError` option; suscribe to the `contenterror` event.
 * Removed `selected` option; use `shown`.
 
-#### Old
-```js
-$('#element').tabs({
-    'selected': 2
-});
-```
-#### New
-
-```js
-$('#element').tabs({
-    'shown': 2
-});
-```
+    ```js
+    $('#element').tabs({
+        'shown': 2
+    });
+    ```
 
 ### Properties
 * Removed `element` property; use `$container`.
@@ -428,20 +402,11 @@ $('#element').tabs({
 ### Options
 * Removed `onSelect` option; suscribe to the `select` event.
 * Removed `selected` option; use `shown`.
-
-#### Old
-```js
-$('#element').menu({
-    'selected': 2
-});
-```
-#### New
-
-```js
-$('#element').menu({
-    'shown': 2
-});
-```
+    ```js
+    $('#element').menu({
+        'shown': 2
+    });
+    ```
 
 ### Properties
 * Removed `element` property; use `$container`.
@@ -494,34 +459,34 @@ The `ch.Form` API has been redesigned to easy manipulation. Now, you have more c
 * Removed `afterSubmit` event.
 * Removed `submit` event.
 
-#### Old
-```js
-form.on('beforeSubmit', function () {
-    // Some code here!
-});
-
-form.on('submit', function () {
-    // Some code here!
-});
-
-form.on('afterSubmit', function () {
-    // Some code here!
-});
-```
-
-#### New
-```js
-$('.myForm').on('submit', function (event) {
-    
-    // Some code here!
-    
-    if (!form.hasError()) {
-        event.preventDefault();
-
+    #### Old
+    ```js
+    form.on('beforeSubmit', function () {
         // Some code here!
-    }
-});
-```
+    });
+
+    form.on('submit', function () {
+        // Some code here!
+    });
+
+    form.on('afterSubmit', function () {
+        // Some code here!
+    });
+    ```
+
+    #### New
+    ```js
+    $('.myForm').on('submit', function (event) {
+        
+        // Some code here!
+        
+        if (!form.hasError()) {
+            event.preventDefault();
+
+            // Some code here!
+        }
+    });
+    ```
 
 * Removed `beforeValidate` event.
 * Removed `afterValidate` event.
@@ -529,37 +494,37 @@ $('.myForm').on('submit', function (event) {
 * Removed `beforeValidate` event; use `beforevalidate`.
 * Added `success` event.
 
-#### Old
-```js
-form.on('validate', function () {
-    // Some code here!
-});
-```
+    #### Old
+    ```js
+    form.on('validate', function () {
+        // Some code here!
+    });
+    ```
 
-#### New
-```js
-form.on('success', function (event) {
-    event.preventDefault();
+    #### New
+    ```js
+    form.on('success', function (event) {
+        event.preventDefault();
 
-    // Some code here!
-});
-```
+        // Some code here!
+    });
+    ```
 
 * Added `error` event.
 
-#### Old
-```js
-form.on('error', function () {
-    // Some code here!
-});
-```
+    #### Old
+    ```js
+    form.on('error', function () {
+        // Some code here!
+    });
+    ```
 
-#### New
-```js
-form.on('error', function (errors) {
-    // Some code here!
-});
-```
+    #### New
+    ```js
+    form.on('error', function (errors) {
+        // Some code here!
+    });
+    ```
 
 ## ch.Validation
 The `ch.Validation` API has been redesigned to easy manipulation. You can use validations interfaces: `ch.Custom`, `ch.Required`, `ch.String`, `ch.Email`, `ch.Url`, `ch.MaxLength`, `ch.MinLength`,  `ch.Number`,  `ch.Max`,  `ch.Min` and `ch.Price`.
@@ -570,82 +535,42 @@ The `ch.Validation` API has been redesigned to easy manipulation. You can use va
 * Removed `afterValidate` option.
 * Removed `beforeValidate` option; suscribe to the `beforevalidate` event.
 
-#### Old
-```js
-$('#element').validation({
-    'beforeValidate': function () {}
-})
-```
-
-#### New
-```js
-validation.on('beforevalidate',function () {
-    // Some code here!
-});
-```
+    ```js
+    validation.on('beforevalidate',function () {
+        // Some code here!
+    });
+    ```
 
 * Removed `onValidate` option; suscribe to the `success` event.
 
-#### Old
-```js
-$('#element').validation({
-    'onValidated': function () {}
-})
-```
-
-#### New
-```js
-validation.on('success',function () {
-    // Some code here!
-});
-```
+    ```js
+    validation.on('success',function () {
+        // Some code here!
+    });
+    ```
 
 * Removed `onError` option; suscribe to the `error` event.
 
-#### Old
-```js
-$('#element').validation({
-    'onError': function () {}
-})
-```
-
-#### New
-```js
-validation.on('error',function (error) {
-    // Some code here!
-});
-```
+    ```js
+    validation.on('error',function (error) {
+        // Some code here!
+    });
+    ```
 
 * Removed `onClear` option; suscribe to the `clear` event.
 
-#### Old
-```js
-$('#element').validation({
-    'onClear': function () {}
-})
-```
-
-#### New
-```js
-validation.on('clear',function () {
-    // Some code here!
-});
+    ```js
+    validation.on('clear',function () {
+        // Some code here!
+    });
 
 * Removed `content` option; use `message`.
 
-### Old
-```js
-$('#element').required({
-    'content': 'Some message!'
-})
-```
-
-### New
-```js
-$('#element').required({
-    'message': 'Some message!'
-})
-```
+    ```js
+    $('#element').required({
+        'message': 'Some message!'
+    })
+    ```
 
 * Removed `condition` option; use `conditions`.
 * Removed `context` option; use `reference`.
@@ -707,19 +632,11 @@ $('#element').validation({
 * Removed `beforeValidate` event.
 * Removed `validated` event; use `success`.
 
-#### Old
-```js
-validation.on('validated',function () {
-    // Some code here!
-});
-```
-
-#### New
-```js
-validation.on('success',function (event) {
-    // Some code here!
-});
-```
+    ```js
+    validation.on('success',function (event) {
+        // Some code here!
+    });
+    ```
 
 * Removed `afterValidate` event.
 

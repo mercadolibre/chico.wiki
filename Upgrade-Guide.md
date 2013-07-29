@@ -252,7 +252,7 @@ $('#element').expandable({
 
 ## ch.Popover
 
-**Previously known as *ch.Floats*. Includes *ch.Layer*, *ch.Modal*, *ch.Tooltip*, *ch.Transition*, *ch.Zoom* and add the new widget *ch.Bubble* (used for validation errors).**
+**Previously known as *ch.Floats*. It includes *ch.Layer*, *ch.Modal*, *ch.Tooltip*, *ch.Transition*, *ch.Zoom* and add the new widget *ch.Bubble* (used for validation errors).**
 
 The Floats were redesigned as Popover to be the basic unit of a dialog window. It can be instantiated as a generic widget too. Widgets that inherits from Popover, just adds specific functionality. For example, a Modal window shows and hides an underlay.
 
@@ -269,6 +269,7 @@ $.modal();
 ```
 
 ### Options
+* Removed `reposition` option.
 * Removed `onShow` option; suscribe to the `show` event.
     ```js
     $('#element').layer().on('show', function () {});
@@ -354,6 +355,105 @@ $('#element').layer({
 * Removed `contentLoad` event; use `contentdone`.
 * Removed `contentError` event; use `contenterror`.
 * Added `contentwaiting` event.
+
+
+
+
+## ch.Dropdown
+
+The Dropdown has been redesigned to share most of its code (and its public API) with widgets with similar behavior. That's why now it's part of ch.Popover.
+
+### Options
+* Removed `open` option.
+* Removed `icon` option.
+* Removed `reposition` option. Reposition manually and use these styles for upwards Dropdown:
+    ```css
+    .ch-dropdown[data-side="top"] {
+        border-radius: 5px 5px 5px 0px;
+    }
+
+    .ch-dropdown-trigger-on[data-side="top"],
+    .ch-dropdown-trigger-on[data-side="top"]:hover {
+        border-radius: 0 0 3px 3px;
+    }
+    ```
+* Removed `onShow` option; suscribe to the `show` event.
+    ```js
+    $('#element').dropdown().on('show', function () {});
+    ```
+* Removed `onHide` option; suscribe to the `hide` event.
+    ```js
+    $('#element').dropdown().on('hide', function () {});
+    ```
+* Removed `points` option; use `side` and `align`.
+* Update `fx:Boolean` option; use `fx:Boolean || String`.
+* Added `addClass` option.
+* Added `offsetX` and `offsetY`.
+* Added `shownby` option.
+* Added `hiddenby` option.
+* Added `skin` option. This replaces the old way of instantiate a Dropdown skin, where you added the CSS class `ch-dropdown-skin` to the main HTML element.
+* Added `shortcuts` option.
+* Added `width` option.
+* Added `height` option.
+* Added `positioned` option.
+* Added `waiting` option.
+
+
+#### Old
+```js
+$('#element').dropdown({
+    'open': false,
+    'icon': true,
+    'reposition': true,
+    'points': 'lt lb',
+    'fx': false
+});
+```
+
+#### New
+```js
+$('#element').dropdown({
+    'side': 'bottom',
+    'align': 'left',
+    'fx': 'fadeIn',
+    'offsetX': 0,
+    'offsetY': 10,
+    'shownby': 'mouseenter',
+    'hiddenby': 'button-only',
+    'skin': true,
+    'shortcuts': true,
+    'width': '100px',
+    'height': '50px',
+    'positioned': 'absolute',
+    'waiting': '<div class="ch-loading ch-loading-centered"></div>'
+});
+```
+
+### Properties
+* Removed `element` property; use `$trigger`.
+* Removed `type` property; use `name`.
+* Added `$container` property.
+
+### Methods
+* Removed `trigger()` method; use `emit()`.
+* Removed `isActive()` method; use `isShown()`.
+* Removed `position()` method; use `refreshPosition()`.
+* Added `init()` method.
+* Added `enable()` method.
+* Added `destroy()` method.
+* Added `disable()` method.
+* Added `listeners()` method.
+* Added `require()` method.
+* Added `constructor()` method.
+* Added `width` method.
+* Added `height` method.
+* Added `content` method.
+
+### Events
+* Added `contentdone` event.
+* Added `contenterror` event.
+* Added `contentwaiting` event.
+
 
 
 ## ch.Tabs

@@ -529,6 +529,7 @@ The `ch.Validation` API has been redesigned to easy manipulation. You can use va
 * Removed `beforeValidate` option.
 * Removed `afterValidate` option.
 * Removed `beforeValidate` option; suscribe to the `beforevalidate` event.
+
 #### Old
 ```js
 $('#element').validation({
@@ -544,6 +545,7 @@ validation.on('beforevalidate',function () {
 ```
 
 * Removed `onValidate` option; suscribe to the `success` event.
+
 #### Old
 ```js
 $('#element').validation({
@@ -559,6 +561,7 @@ validation.on('success',function () {
 ```
 
 * Removed `onError` option; suscribe to the `error` event.
+
 #### Old
 ```js
 $('#element').validation({
@@ -574,6 +577,7 @@ validation.on('error',function (error) {
 ```
 
 * Removed `onClear` option; suscribe to the `clear` event.
+
 #### Old
 ```js
 $('#element').validation({
@@ -588,6 +592,7 @@ validation.on('clear',function () {
 });
 
 * Removed `content` option; use `message`.
+
 ### Old
 ```js
 $('#element').required({
@@ -679,7 +684,7 @@ validation.on('success',function (event) {
 * Removed `afterValidate` event.
 
 ### ch.Custom
-The `ch.Custom` API has been redesigned to create and manipulate multiple custom validations instance with the same trigger. 
+The `ch.Custom` API has been redesigned to create and manipulate multiple custom validations instance with the same trigger.
 Now, you should give a name to your custom validations.
 
 #### Old

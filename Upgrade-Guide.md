@@ -429,10 +429,25 @@ The `ch.Form` API has been redesigned to easy manipulation. Now, you have more c
 * Removed `afterSubmit` option.
 * Removed `afterValidate` option.
 * Removed `beforeValidate` option; suscribe to the `beforevalidate` event.
+    ```js
+    form.on('beforevalidate', function () {...});
+    ```
 * Removed `onValidate` option; suscribe to the `success` event.
+    ```js
+    validation.on('success', function () {...});
+    ```
 * Removed `onError` option; suscribe to the `error` event.
+    ```js
+    validation.on('error', function () {...});
+    ```
 * Removed `onClear` option; suscribe to the `clear` event.
+    ```js
+    validation.on('clear', function () {...});
+    ```
 * Removed `onReset` option; suscribe to the `reset` event.
+    ```js
+    validation.on('reset', function () {...});
+    ```
 
 ### Properties
 * Removed `messages` property.
@@ -458,17 +473,11 @@ The `ch.Form` API has been redesigned to easy manipulation. Now, you have more c
 
     #### Old
     ```js
-    form.on('beforeSubmit', function () {
-        // Some code here!
-    });
+    form.on('beforeSubmit', function () {...});
 
-    form.on('submit', function () {
-        // Some code here!
-    });
+    form.on('submit', function () {...});
 
-    form.on('afterSubmit', function () {
-        // Some code here!
-    });
+    form.on('afterSubmit', function () {...});
     ```
 
     #### New
@@ -492,9 +501,7 @@ The `ch.Form` API has been redesigned to easy manipulation. Now, you have more c
 
     #### Old
     ```js
-    form.on('validate', function () {
-        // Some code here!
-    });
+    form.on('validate', function () {...});
     ```
 
     #### New
@@ -509,16 +516,12 @@ The `ch.Form` API has been redesigned to easy manipulation. Now, you have more c
 
     #### Old
     ```js
-    form.on('error', function () {
-        // Some code here!
-    });
+    form.on('error', function () {...});
     ```
 
     #### New
     ```js
-    form.on('error', function (errors) {
-        // Some code here!
-    });
+    form.on('error', function (errors) {...});
     ```
 
 ## ch.Validation

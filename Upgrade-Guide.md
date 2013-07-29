@@ -165,16 +165,16 @@ The viewport has been redesigned to ease viewport management.
     #### Old
     ```js
     $('#element').datePicker({
-    'closable': 'click',
-    'points': 'lt lt'
+        'closable': 'click',
+        'points': 'lt lt'
     });
     ```
     #### New
     ```js
     $('#element').datePicker({
-    'hiddenby': 'pointers-only',
-    'side': 'bottom',
-    'align': 'center'
+        'hiddenby': 'pointers-only',
+        'side': 'bottom',
+        'align': 'center'
     });
     ```
 
@@ -206,7 +206,6 @@ The viewport has been redesigned to ease viewport management.
     ```js
     expandable.on('show', function () {...});
     ```
-
 * Removed `onHide` option; suscribe to the `hide` event.
 * Added `toggle` option.
 * Added `content` option.
@@ -223,7 +222,6 @@ $('#element').expandable({
 ```js
 $('#element').expandable().show();
 ```
-
 ```js
 $('#element').expandable({
     'toggle': true,
@@ -365,7 +363,6 @@ $('#element').layer({
 * Removed `onContentLoad` option; suscribe to the `contentdone` event.
 * Removed `onContentError` option; suscribe to the `contenterror` event.
 * Removed `selected` option; use `shown`.
-
     ```js
     $('#element').tabs({
         'shown': 2
@@ -487,7 +484,6 @@ The `ch.Form` API has been redesigned to easy manipulation. Now, you have more c
         }
     });
     ```
-
 * Removed `beforeValidate` event.
 * Removed `afterValidate` event.
 * Removed `validate` event.
@@ -509,7 +505,6 @@ The `ch.Form` API has been redesigned to easy manipulation. Now, you have more c
         // Some code here!
     });
     ```
-
 * Added `error` event.
 
     #### Old
@@ -534,44 +529,27 @@ The `ch.Validation` API has been redesigned to easy manipulation. You can use va
 * Removed `beforeValidate` option.
 * Removed `afterValidate` option.
 * Removed `beforeValidate` option; suscribe to the `beforevalidate` event.
-
     ```js
-    validation.on('beforevalidate',function () {
-        // Some code here!
-    });
+    validation.on('beforevalidate', function () {...});
     ```
-
 * Removed `onValidate` option; suscribe to the `success` event.
-
     ```js
-    validation.on('success',function () {
-        // Some code here!
-    });
+    validation.on('success', function () {...});
     ```
-
 * Removed `onError` option; suscribe to the `error` event.
-
     ```js
-    validation.on('error',function (error) {
-        // Some code here!
-    });
+    validation.on('error', function () {...});
     ```
-
 * Removed `onClear` option; suscribe to the `clear` event.
-
     ```js
-    validation.on('clear',function () {
-        // Some code here!
-    });
-
+    validation.on('clear', function () {...});
+    ```
 * Removed `content` option; use `message`.
-
     ```js
     $('#element').required({
         'message': 'Some message!'
     })
     ```
-
 * Removed `condition` option; use `conditions`.
 * Removed `context` option; use `reference`.
 * Removed `points` option; use `side` and `align`.
@@ -631,13 +609,9 @@ $('#element').validation({
 ### Events
 * Removed `beforeValidate` event.
 * Removed `validated` event; use `success`.
-
     ```js
-    validation.on('success',function (event) {
-        // Some code here!
-    });
+    validation.on('success', function () {...});
     ```
-
 * Removed `afterValidate` event.
 
 ## ch.Custom

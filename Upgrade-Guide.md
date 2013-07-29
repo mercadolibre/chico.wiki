@@ -590,7 +590,6 @@ $('#element').validation({
 validation.on('clear',function () {
     // Some code here!
 });
-```
 
 * Removed `content` option; use `message`.
 
@@ -684,9 +683,9 @@ validation.on('success',function (event) {
 
 * Removed `afterValidate` event.
 
-### ch.Custom
-The `ch.Custom` API has been redesigned to create and manipulate multiple custom validations instance with the same trigger.
-Now, you should give a name to your custom validations.
+## ch.Custom
+The `ch.Custom` API has been redesigned to create and manipulate multiple `custom` validations instance with the same trigger.
+Now, you should give a name to your `custom` validations.
 
 #### Old
 ```js
@@ -704,16 +703,4 @@ $('#element').custom('some-name', function (value) {
         return value === 'Something';
 
     }, 'This is a custom Validation!');
-```
-
-```js
-$('#element').custom({
-    'name': 'something',
-    'fn': function () {...},
-    'message': 'This is a custom validation.',
-    'offsetX': 10,
-    'offsetY': 0,
-    'side': 'left',
-    'align': 'top'
-});
 ```

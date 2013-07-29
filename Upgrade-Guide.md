@@ -341,9 +341,9 @@ $.modal();
 * Removed `event` option; use `shownby`.
 * Removed `closable` option; use `hiddenby`.
 * Removed `closeButton` option; the Close button appears with `'hiddenby': 'button-only'` or `'hiddenby': 'all'` options.
-* Update `fx:Boolean` option; use `fx:Boolean || String`.
-* Update `width:Number || String` option; use `width:String`.
-* Update `height:Number || String` option; use `height:String`.
+* Updated `fx:Boolean` option; use `fx:Boolean || String`.
+* Updated `width:Number || String` option; use `width:String`.
+* Updated `height:Number || String` option; use `height:String`.
 * Added `positioned` option.
 * Added `waiting` option.
 
@@ -390,8 +390,8 @@ $('#element').layer({
 * Removed `trigger()` method; use `emit()`.
 * Removed `isActive()` method; use `isShown()`.
 * Removed `position()` method; use `refreshPosition()`.
-* Update `width(Number || String)` method; use `width(String)`.
-* Update `height(Number || String)` method; use `height(String)`.
+* Updated `width(Number || String)` parameters; use `width(String)`.
+* Updated `height(Number || String)` parameters; use `height(String)`.
 * Added `init()` method.
 * Added `enable()` method.
 * Added `destroy()` method.
@@ -410,7 +410,7 @@ $('#element').layer({
 
 ## ch.Dropdown
 
-The Dropdown has been redesigned to share most of its code (and its public API) with widgets with similar behavior. That's why now it's part of ch.Popover.
+The Dropdown was redesigned to share most of its code (and its public API) with widgets with similar behavior. That's why now it's part of ch.Popover.
 
 ### Options
 * Removed `open` option.
@@ -435,7 +435,7 @@ The Dropdown has been redesigned to share most of its code (and its public API) 
     $('#element').dropdown().on('hide', function () {});
     ```
 * Removed `points` option; use `side` and `align`.
-* Update `fx:Boolean` option; use `fx:Boolean || String`.
+* Updated `fx:Boolean` option; use `fx:Boolean || String`.
 * Added `addClass` option.
 * Added `offsetX` and `offsetY`.
 * Added `shownby` option.
@@ -468,7 +468,7 @@ $('#element').dropdown({
     'offsetX': 0,
     'offsetY': 10,
     'shownby': 'mouseenter',
-    'hiddenby': 'button-only',
+    'hiddenby': 'mouseleave',
     'skin': true,
     'shortcuts': true,
     'width': '100px',
@@ -503,6 +503,91 @@ $('#element').dropdown({
 * Added `contenterror` event.
 * Added `contentwaiting` event.
 
+
+
+
+
+## ch.Carousel
+
+### Options
+* Removed `page` option.
+* Removed `width` option; it's an adaptive widget, so set a width in CSS for the element that wraps the Carousel in your layout.
+* Removed `onNext` option; suscribe to the `next` event.
+    ```js
+    $('#element').carousel().on('next', function () {});
+    ```
+* Removed `onPrev` option; suscribe to the `prev` event.
+    ```js
+    $('#element').carousel().on('prev', function () {});
+    ```
+* Removed `onRedraw` option; suscribe to the `redraw` event.
+    ```js
+    $('#element').carousel().on('redraw', function () {});
+    ```
+* Removed `onSelect` option; suscribe to the `select` event.
+    ```js
+    $('#element').carousel().on('select', function () {});
+    ```
+* Removed `onItemsAdded` option; suscribe to the `addeditems` event.
+    ```js
+    $('#element').carousel().on('addeditems', function () {});
+    ```
+* Removed `asyncData` and `asyncRender` options; use `async` option and `addeditems` event:
+    ```js
+    $('#element').carousel({
+        'async': 10
+    }).on('addeditems', function ($items) {
+        // Inject content into the added <li> elements
+        $.each($items, function (i, e) {
+            $(e).html('Content into one of newly inserted <li> elements.');
+        });
+    });
+    ```
+* Removed `maxItems` option; use `limitPerPage`.
+* Updated `arrows:String` option; use `arrows:Boolean`.
+
+#### Old
+```js
+$('#element').carousel({
+    'width': 300,
+    'page': 2,
+    'asyncData': ['First', 'Second', 'Third'],
+    'asyncRender: function (a) { return a + 'element'; },
+    'maxItems': 2,
+    'arrows': 'over'
+});
+```
+
+#### New
+```js
+$('#element').carousel({
+    'async': 3,
+    'limitPerPage': 2
+});
+```
+
+### Properties
+* Removed `type` property; use `name`.
+* Removed `element` property.
+
+### Methods
+* Removed `arrows()` method.
+* Removed `page()` method.
+* Removed `itemsPerPage()` method.
+* Removed `play()` and `pause()` methods; use the extension **ch.carousel.autoSliding.js** from the **/extension** folder in repository.
+* Removed `redraw()` method; use `refresh()`.
+* Removed `trigger()` method; use `emit()`.
+* Added `init()` method.
+* Added `enable()` method.
+* Added `destroy()` method.
+* Added `disable()` method.
+* Added `listeners()` method.
+* Added `require()` method.
+* Added `constructor()` method.
+
+### Events
+* Removed `redraw` event; use `refresh`.
+* Removed `itemsAdded` event; use `addeditems`.
 
 
 ## ch.Tabs

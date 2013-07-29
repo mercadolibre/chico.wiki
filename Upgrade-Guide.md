@@ -747,13 +747,6 @@ The `ch.Form` API has been redesigned to easy manipulation. Now, you have more c
     });
     ```
 * Added `error` event.
-
-    #### Old
-    ```js
-    form.on('error', function () {...});
-    ```
-
-    #### New
     ```js
     form.on('error', function (errors) {...});
     ```

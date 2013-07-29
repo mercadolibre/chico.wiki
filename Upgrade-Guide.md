@@ -230,24 +230,110 @@ $('#element').expandable({
 * Removed `contentError` event; use `contenterror`.
 * Added `contentloading` event.
 
-## ch.Popover (a.k.a. ch.Floats)
+## ch.Popover
 
-The Popover has been redesigned to be the basic unit of a dialog window. It can be instantiated as a generic widget. Widgets that inherits from Popover, just adds specific functionality.
+**Previously known as *ch.Floats*. Includes *ch.Layer*, *ch.Modal*, *ch.Tooltip*, *ch.Transition*, *ch.Zoom* and add the new widget *ch.Bubble* (used for validation errors).**
 
-It also has the ability to be instantiated without the need of an existent element (usually implemented with an `<a>` tag in some Floats):
+The Floats were redesigned as Popover to be the basic unit of a dialog window. It can be instantiated as a generic widget too. Widgets that inherits from Popover, just adds specific functionality. For example, a Modal window shows and hides an underlay.
 
+Popover also has the ability to be instantiated without the need of an existent element. It means you no longer need to create an element in memory (usually implemented with an `<a>` tag) to create a widget:
+
+#### Old way
 ```js
-$.popover();
+$('<a>').modal();
 ```
 
-And like any other widget, it can receive an object with options:
+#### New way
 ```js
-$('#element').popover({
-    // options
+$.modal();
+```
+
+### Options
+* Removed `onShow` option; suscribe to the `show` event.
+    ```js
+    $.layer().on('show', function () {});
+    ```
+* Removed `onHide` option; suscribe to the `hide` event.
+    ```js
+    $.layer().on('hide', function () {});
+    ```
+* Removed `onContentLoad` option; suscribe to the `contentdone` event.
+    ```js
+    $.layer().on('contentdone', function () {});
+    ```
+* Removed `onContentError` option; suscribe to the `contenterror` event.
+    ```js
+    $.layer().on('contenterror', function () {});
+    ```
+* Removed `classes` option; use `addClass`.
+* Removed `points` option; use `side` and `align`.
+* Removed `offset` option; use `offsetX` and `offsetY`.
+* Removed `event` option; use `shownby`.
+* Removed `closable` option; use `hiddenby`.
+* Removed `closeButton` option; the Close button appears with `'hiddenby': 'button-only'` or `'hiddenby': 'all'` options.
+* Update `fx:Boolean` option; use `fx:Boolean || String`.
+* Update `width:Number || String` option; use `width:String`.
+* Update `height:Number || String` option; use `height:String`.
+* Added `positioned` option.
+* Added `waiting` option.
+
+#### Old
+```js
+$('#element').layer({
+    'classes': 'test',
+    'points': 'lt lb',
+    'offset': '0 10',
+    'event': 'click',
+    'closable': 'button',
+    'closeButton': true,
+    'fx': true,
+    'width': 100,
+    'height': 50
 });
 ```
 
-Widgets that extends functionality from Popover includes **Bubble**, **Layer**, **Modal**, **Zoom**, **Dropdown**, **Tooltip** and **Transition**.
+#### New
+```js
+$('#element').layer({
+    'addClass': 'test',
+    'side': 'bottom',
+    'align': 'left',
+    'offsetX': 0,
+    'offsetY': 10,
+    'shownby': 'mouseenter',
+    'hiddenby': 'button-only',
+    'fx': 'fadeIn',
+    'width': '100px',
+    'height': '50px',
+    'positioned': 'absolute',
+    'waiting': '<div class="ch-loading ch-loading-centered"></div>'
+});
+```
+
+### Properties
+* Removed `element` property; use `$trigger`.
+* Removed `type` property; use `name`.
+* Added `$container` property.
+
+### Methods
+* Removed `closable()` method.
+* Removed `trigger()` method; use `emit()`.
+* Removed `isActive()` method; use `isShown()`.
+* Removed `position()` method; use `refreshPosition()`.
+* Update `width(Number || String)` method; use `width(String)`.
+* Update `height(Number || String)` method; use `height(String)`.
+* Added `init()` method.
+* Added `enable()` method.
+* Added `destroy()` method.
+* Added `disable()` method.
+* Added `listeners()` method.
+* Added `require()` method.
+* Added `constructor()` method.
+
+### Events
+* Removed `contentLoad` event; use `contentdone`.
+* Removed `contentError` event; use `contenterror`.
+* Added `contentloading` event.
 
 
 ## ch.Tabs

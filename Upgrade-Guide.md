@@ -785,7 +785,7 @@ $('#element').validation({
     },
     'context': '#context',
     'points': 'lt rt',
-    'offset': '10 0',
+    'offset': '10 0'
 });
 ```
 

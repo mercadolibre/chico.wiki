@@ -232,28 +232,22 @@ $('#element').expandable({
 
 ## ch.Popover (a.k.a. ch.Floats)
 
-The Popover has been redesigned to be the basic unit of a dialog window. It can be instantiated as a generic widget. Widgets that inherits from Popover, just add a little extra functionality.
+The Popover has been redesigned to be the basic unit of a dialog window. It can be instantiated as a generic widget. Widgets that inherits from Popover, just adds specific functionality.
 
-It also has the ability to be instantiated without the need of an existent element (usually implemented with an `<a>` tag in Floats):
+It also has the ability to be instantiated without the need of an existent element (usually implemented with an `<a>` tag in some Floats):
 
 ```js
 $.popover();
 ```
 
-And as any widget, it can receive an object with options:
+And like any other widget, it can receive an object with options:
 ```js
 $('#element').popover({
     // options
 });
-
-// or
-
-$.popover({
-    // options
-});
 ```
 
-Widgets that inherits from Popover includes **Bubble**, **Layer**, **Modal**, **Zoom**, **Dropdown**, **Tooltip** and **Transition**.
+Widgets that extends functionality from Popover includes **Bubble**, **Layer**, **Modal**, **Zoom**, **Dropdown**, **Tooltip** and **Transition**.
 
 ## ch.Layer
 
@@ -341,18 +335,6 @@ $('#element').layer({
 * Added `require()` method.
 * Added `constructor()` method.
 
-The `show()` method now can receive a new content as parameter:
-
-#### Old
-```js
-foo.content('New content').show();
-```
-
-#### New
-```js
-foo.show('New content');
-```
-
 ### Events
 * Removed `contentLoad` event; use `contentdone`.
 * Removed `contentError` event; use `contenterror`.
@@ -438,18 +420,6 @@ $('#element').tooltip({
 * Added `disable()` method.
 * Added `listeners()` method.
 * Added `require()` method.
-
-The `show()` method now can receive a new content as parameter:
-
-#### Old
-```js
-foo.content('New content').show();
-```
-
-#### New
-```js
-foo.show('New content');
-```
 
 ### Events
 * Removed `contentLoad` event; use `contentdone`.

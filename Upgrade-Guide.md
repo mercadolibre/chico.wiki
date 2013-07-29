@@ -1,5 +1,3 @@
-# Upgrading from 0.x.x to 1.0 [WIP]
-
 ## Core (ch)
 * Removed `ch.cache` object.
 * Removed `ch.debug()` method.

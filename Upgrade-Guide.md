@@ -500,7 +500,7 @@ $('#element').tabs({
 ### Events
 * Removed `contentLoad` event; use `contentdone`.
 * Removed `contentError` event; use `contenterror`.
-* Added contentloading event.
+* Added `contentloading` event.
 * Added `select` event.
 
 ## ch.Menu

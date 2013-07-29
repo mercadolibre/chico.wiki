@@ -200,9 +200,9 @@ $('#element').expandable({
 
 ```js
 $('#element').expandable().show();
+````
 
-// or
-
+```js
 $('#element').expandable({
     'toggle': true,
     'content': 'Some content!',

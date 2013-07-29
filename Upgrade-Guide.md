@@ -102,8 +102,8 @@ The `ch.Content` ability has been redesigned. We updated `content(options)` to `
 
 ### Events
 * Removed `contentLoad` event; use `contentdone`.
-* Removed `content` event; use `contentwaiting`.
 * Removed `contentError` event; use `contenterror`.
+* Added `contentwaiting` event.
 
 ## ch.Viewport
 The viewport has been redesigned to ease viewport management.

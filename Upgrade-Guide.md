@@ -1,4 +1,4 @@
-### Upgrading from 0.x.x to 1.0 [WIP]
+# Upgrading from 0.x.x to 1.0 [WIP]
 
 ## Core (ch)
 * Removed `ch.cache` object.
@@ -66,7 +66,7 @@ new ch.Positioner({
 ```
 
 ## ch.Content
-Tha ch.Content ability has been redesigned. We updated `content(options)` to `content(content, [options])`.
+The `ch.Content` ability has been redesigned. We updated `content(options)` to `content(content, [options])`.
 
 ### Parameters
 * Added `content` parameter.
@@ -90,6 +90,7 @@ Tha ch.Content ability has been redesigned. We updated `content(options)` to `co
         ```
 * Added `options` (optional) parameter.
     ```js
+    // Use only with AJAX content
     widget.content('http://www.some-url.com',  {
         'method': 'POST',
         'params': 'x-request=true',

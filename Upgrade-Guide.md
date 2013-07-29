@@ -9,7 +9,7 @@ Our APIs have been redesigned, following these goals:
 3. Add performance improvements.
 4. Be Modular.
 
-* [Core (ch)]()
+* [Core (ch)](#core-ch)
     * [ch.Positioner]()
     * [ch.Content]()
     * [ch.Viewport]()

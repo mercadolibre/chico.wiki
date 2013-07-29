@@ -197,6 +197,19 @@ $('#element').datePicker({
 ### Options
 * Removed `open` option.
 * Removed `onShow` option; suscribe to the `show` event.
+
+#### Old
+```js
+$('#element').expandable({
+    'onSelect': function () {...}
+});
+```
+
+#### New
+```js
+datePicker.on('select', function () {...});
+```
+
 * Removed `onHide` option; suscribe to the `hide` event.
 * Added `toggle` option.
 * Added `content` option.
@@ -208,8 +221,8 @@ $('#element').expandable({
     'open': true
 });
 ```
-#### New
 
+#### New
 ```js
 $('#element').expandable().show();
 ```

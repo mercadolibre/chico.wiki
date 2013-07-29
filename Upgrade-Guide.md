@@ -406,7 +406,7 @@ $('.myForm').on('submit', function (event) {
 #### Old
 ```js
 form.on('validate',function () {
-    widget.action();
+    // Some code here!
 });
 ```
 
@@ -415,7 +415,7 @@ form.on('validate',function () {
 form.on('success',function (event) {
     event.preventDefault();
 
-    widget.action();
+    // Some code here!
 });
 ```
 
@@ -424,13 +424,13 @@ form.on('success',function (event) {
 #### Old
 ```js
 form.on('error',function () {
-    widget.action();
+    // Some code here!
 });
 ```
 
 #### New
 ```js
 form.on('error',function (errors) {
-    widget.action();
+    // Some code here!
 });
 ```

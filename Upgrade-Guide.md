@@ -141,6 +141,18 @@ The viewport has been redesigned to ease viewport management.
 
 ### Options
 * Removed `onSelect` option; suscribe to the `select` event.
+
+#### Old
+```js
+$('#element').datePicker({
+    'onSelect': function () {...}
+});
+```
+#### New
+```js
+datePicker.on('select', function () {...});
+```
+
 * Removed `points` option; use `side` and `align`.
 * Removed `closable` option; use `hiddenby`.
 

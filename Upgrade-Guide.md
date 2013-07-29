@@ -1,4 +1,4 @@
-# Upgrading from 0.x.x to 1.0 [WIP]
+### Upgrading from 0.x.x to 1.0 [WIP]
 
 ## Core (ch)
 * Removed `ch.cache` object.
@@ -64,6 +64,44 @@ new ch.Positioner({
     'positioned': 'fixed'
 });
 ```
+
+## ch.Content
+Tha ch.Content ability has been redesigned. We updated `content(options)` to `content(content, [options])`.
+
+### Parameters
+* Added `content` parameter.
+    1. AJAX calls.
+        ```js
+        widget.content('http://www.some-url.com');
+        ```
+    2. Plain text.
+        ```js
+        widget.content('Some plain text.');
+        ```
+    3. Query Selectors.
+        #### Old
+        ```js
+        widget.content('#element');
+        ```
+        #### New
+        ```js
+        widget.content($('#element'));
+        ```
+* Added `options` (optional) parameter.
+    ```js
+    widget.content('http://www.some-url.com',  {
+        'method': 'POST',
+        'params': 'x-request=true',
+        'cache': false,
+        'async': true,
+        'waiting': '<div class="ch-loading-big"></div>'
+    });
+    ```
+
+### Events
+* Removed `contentLoad` event; use `contentdone`.
+* Removed `content` event; use `contentwaiting`.
+* Removed `contentError` event; use `contenterror`.
 
 ## ch.Viewport
 The viewport has been redesigned to ease viewport management.

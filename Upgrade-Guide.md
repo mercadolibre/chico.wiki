@@ -366,7 +366,7 @@ The Dropdown has been redesigned to share most of its code (and its public API) 
 ### Options
 * Removed `open` option.
 * Removed `icon` option.
-* Removed `reposition` option; reposition manually and use this CSS for upwards Dropdown:
+* Removed `reposition` option; reposition manually using the method `inViewport()` in [ch.Viewport](//github.com/mercadolibre/chico/wiki/Upgrade-Guide#chviewport) and use this CSS for upwards Dropdown:
     ```css
     .ch-dropdown[data-side="top"] {
         border-radius: 5px 5px 5px 0px;

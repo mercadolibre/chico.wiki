@@ -520,3 +520,194 @@ form.on('error', function (errors) {
     // Some code here!
 });
 ```
+
+## ch.Validation
+The `ch.Validation` API has been redesigned to easy manipulation. You can use validations interfaces: `ch.Custom`, `ch.Required`, `ch.String`, `ch.Email`, `ch.Url`, `ch.MaxLength`, `ch.MinLength`,  `ch.Number`,  `ch.Max`,  `ch.Min` and `ch.Price`.
+
+### Options
+* Removed `classes` option.
+* Removed `beforeValidate` option.
+* Removed `afterValidate` option.
+* Removed `beforeValidate` option; suscribe to the `beforevalidate` event.
+#### Old
+```js
+$('#element').validation({
+    'beforeValidate': function () {}
+})
+```
+
+#### New
+```js
+validation.on('beforevalidate',function () {
+    // Some code here!
+});
+```
+
+* Removed `onValidate` option; suscribe to the `success` event.
+#### Old
+```js
+$('#element').validation({
+    'onValidated': function () {}
+})
+```
+
+#### New
+```js
+validation.on('success',function () {
+    // Some code here!
+});
+```
+
+* Removed `onError` option; suscribe to the `error` event.
+#### Old
+```js
+$('#element').validation({
+    'onError': function () {}
+})
+```
+
+#### New
+```js
+validation.on('error',function (error) {
+    // Some code here!
+});
+```
+
+* Removed `onClear` option; suscribe to the `clear` event.
+#### Old
+```js
+$('#element').validation({
+    'onClear': function () {}
+})
+```
+
+#### New
+```js
+validation.on('clear',function () {
+    // Some code here!
+});
+
+* Removed `content` option; use `message`.
+### Old
+```js
+$('#element').required({
+    'content': 'Some message!'
+})
+```
+
+### New
+```js
+$('#element').required({
+    'message': 'Some message!'
+})
+```
+
+* Removed `condition` option; use `conditions`.
+* Removed `context` option; use `reference`.
+* Removed `points` option; use `side` and `align`.
+* Removed `offset` option; use `offsetX` and `offsetY`.
+
+### Old
+```js
+$('#element').validation({
+    'condition': {
+        'name': 'required'
+    },
+    'context': '#context',
+    'points': 'lt rt',
+    'offset': '10 0',
+});
+```
+
+### New
+```js
+$('#element').validation({
+    'conditions': [
+        {
+            'name': 'required'
+        },
+        {
+            'name': 'custom-name',
+            'fn': function (value) { return value === "custom";},
+            'message': 'This is a custom validation.'
+        }
+    ],
+    'reference': $('#reference'),
+    'offsetX': 10,
+    'offsetY': 0,
+    'side': 'left',
+    'align': 'top'
+});
+```
+
+### Properties
+* Removed `validator`property.
+* Removed `element` property; use `$trigger`.
+* Removed `helper` property; use `bubble`.
+* Removed `float` property; use `bubble`.
+* Removed `type` property; use `name`.
+* Added `error` property.
+* Added `conditions` property.
+
+### Methods
+* Removed `toggleEnable()` method.
+* Removed `isActive()` method; use `isShown()`.
+* Removed `float.position()` method; use `bubble.refreshPosition()`.
+* Removed `trigger()` method; use `emit()`.
+* Added `listeners()` method.
+* Added `require()` method.
+* Added `destroy()` method.
+
+### Events
+* Removed `beforeValidate` event.
+* Removed `validated` event; use `success`.
+
+#### Old
+```js
+validation.on('validated',function () {
+    // Some code here!
+});
+```
+
+#### New
+```js
+validation.on('success',function (event) {
+    // Some code here!
+});
+```
+
+* Removed `afterValidate` event.
+
+### ch.Custom
+The `ch.Custom` API has been redesigned to create and manipulate multiple custom validations instance with the same trigger. 
+Now, you should give a name to your custom validations.
+
+#### Old
+```js
+$('#element').custom(function (value) {
+
+        return value === 'Something';
+
+    }, 'This is a custom Validation!');
+```
+
+#### New
+```js
+$('#element').custom('some-name', function (value) { 
+
+        return value === 'Something';
+
+    }, 'This is a custom Validation!');
+```
+
+```js
+$('#element').custom({
+    'name': 'something',
+    'fn': function () {...},
+    'message': 'This is a custom validation.',
+    'offsetX': 10,
+    'offsetY': 0,
+    'side': 'left',
+    'align': 'top'
+});
+```

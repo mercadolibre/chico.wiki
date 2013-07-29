@@ -200,7 +200,7 @@ $('#element').expandable({
 
 ```js
 $('#element').expandable().show();
-````
+```
 
 ```js
 $('#element').expandable({

@@ -7,7 +7,7 @@ Our APIs have been redesigned, following those goals:
 1. Reuse our code: Mobile + Desktop!
 2. Extend our widgets (using prototypal inheritance).
 3. Add performance improvements.
-4. Be Modular. Be Modular.
+4. Be Modular.
 
 ## Core (ch)
 * Removed `ch.cache` object.

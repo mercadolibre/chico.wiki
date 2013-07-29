@@ -590,6 +590,7 @@ $('#element').validation({
 validation.on('clear',function () {
     // Some code here!
 });
+```
 
 * Removed `content` option; use `message`.
 

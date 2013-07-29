@@ -2,7 +2,7 @@
 
 We wrote this guide to help you to upgrade from Chico UI 0.13.x to Chico UI 1.0.x. 
 
-Our APIs have been redesigned, following those goals:
+Our APIs have been redesigned, following these goals:
 
 1. Reuse our code: Mobile + Desktop!
 2. Extend our widgets (using prototypal inheritance).

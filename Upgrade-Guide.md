@@ -332,3 +332,105 @@ $('#element').menu({
 * Added `disable()` method.
 * Added `content()` method.
 * Added `hide()` method.
+
+## ch.Form
+The `ch.Form` API has been redesigned to easy manipulation. Now, you have more control on the submit event and you decide what do you want to do.
+
+### Options
+* Removed `beforeSubmit` option.
+* Removed `afterSubmit` option.
+* Removed `afterValidate` option.
+* Removed `beforeValidate` option; suscribe to the `beforevalidate` event.
+* Removed `onValidate` option; suscribe to the `success` event.
+* Removed `onError` option; suscribe to the `error` event.
+* Removed `onClear` option; suscribe to the `clear` event.
+* Removed `onReset` option; suscribe to the `reset` event.
+
+### Properties
+* Removed `messages` property.
+* Removed `element` property; use `$container`.
+* Removed `type` property; use `name`.
+* Removed `children` collection; use `validations`.
+* Added `errors` collection.
+
+### Methods
+* Removed `submit()` method.
+* Removed `trigger()` method; use `emit()`.
+* Removed `isValidated()` method; use `hasError()`.
+* Added `listeners()` method.
+* Added `require()` method.
+* Added `destroy()` method.
+* Added `enable()` method.
+* Added `disable()` method.
+
+### Events
+* Removed `beforeSubmit` event.
+* Removed `afterSubmit` event.
+* Removed `submit` event.
+
+#### Old
+```js
+form.on('beforeSubmit', function () {
+    // Some code here!
+});
+
+form.on('submit', function () {
+    // Some code here!
+});
+
+form.on('afterSubmit', function () {
+    // Some code here!
+});
+```
+
+#### New
+```js
+$('.myForm').on('submit', function (event) {
+    
+    // Some code here!
+    
+    if (!form.hasError()) {
+        event.preventDefault();
+
+        // Some code here!
+    }
+});
+```
+
+* Removed `beforeValidate` event.
+* Removed `afterValidate` event.
+* Removed `validate` event.
+* Removed `beforeValidate` event; use `beforevalidate`.
+* Added `success` event.
+
+#### Old
+```js
+form.on('validate',function () {
+    widget.action();
+});
+```
+
+#### New
+```js
+form.on('success',function (event) {
+    event.preventDefault();
+
+    widget.action();
+});
+```
+
+* Added `error` event.
+
+#### Old
+```js
+form.on('error',function () {
+    widget.action();
+});
+```
+
+#### New
+```js
+form.on('error',function (errors) {
+    widget.action();
+});
+```

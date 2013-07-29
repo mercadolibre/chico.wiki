@@ -267,15 +267,27 @@ $.layer();
 
 ### Options
 * Removed `onShow` option; suscribe to the `show` event.
+    ```js
+    $.layer().on('show', function () {});
+    ```
 * Removed `onHide` option; suscribe to the `hide` event.
+    ```js
+    $.layer().on('hide', function () {});
+    ```
 * Removed `onContentLoad` option; suscribe to the `contentdone` event.
+    ```js
+    $.layer().on('contentdone', function () {});
+    ```
 * Removed `onContentError` option; suscribe to the `contenterror` event.
+    ```js
+    $.layer().on('contenterror', function () {});
+    ```
 * Removed `classes` option; use `addClass`.
 * Removed `points` option; use `side` and `align`.
 * Removed `offset` option; use `offsetX` and `offsetY`.
 * Removed `event` option; use `shownby`.
 * Removed `closable` option; use `hiddenby`.
-* Removed `closeButton` option; the close button appears with `'hiddenby': 'button-only'` or `'hiddenby': 'all'` options.
+* Removed `closeButton` option; the Close button appears with `'hiddenby': 'button-only'` or `'hiddenby': 'all'` options.
 * Update `fx:Boolean` option; use `fx:Boolean || String`.
 * Update `width:Number || String` option; use `width:String`.
 * Update `height:Number || String` option; use `height:String`.
@@ -358,9 +370,21 @@ $.tooltip();
 
 ### Options
 * Removed `onShow` option; suscribe to the `show` event.
+    ```js
+    $.tooltip().on('show', function () {});
+    ```
 * Removed `onHide` option; suscribe to the `hide` event.
+    ```js
+    $.tooltip().on('hide', function () {});
+    ```
 * Removed `onContentLoad` option; suscribe to the `contentdone` event.
+    ```js
+    $.tooltip().on('contentdone', function () {});
+    ```
 * Removed `onContentError` option; suscribe to the `contenterror` event.
+    ```js
+    $.tooltip().on('contenterror', function () {});
+    ```
 * Removed `classes` option; use `addClass`.
 * Removed `points` option; use `side` and `align`.
 * Removed `offset` option; use `offsetX` and `offsetY`.

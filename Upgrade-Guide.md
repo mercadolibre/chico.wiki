@@ -66,7 +66,7 @@ new ch.Positioner({
 ```
 
 ## ch.Content
-The `ch.Content` ability has been redesigned. We updated `content(options)` to `content(content, [options])`.
+We updated the `content(options)` ability to `content(content, [options])`.
 
 ### Parameters
 * Added `content` parameter.

@@ -90,19 +90,9 @@ The viewport has been redesigned to ease viewport management.
 
 ### Options
 * Removed `onSelect` option; suscribe to the `select` event.
-
-#### Old
-```js
-$('#element').calendar({
-    'onSelect': function () {...}
-});
-```
-
-#### New
-```js
-calendar.on('select', function () {...});
-```
-
+    ```js
+    calendar.on('select', function () {...});
+    ```
 * Removed `onNextMonth` option; suscribe to the `nextmonth` event.
 
 #### Old

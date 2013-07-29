@@ -90,10 +90,74 @@ The viewport has been redesigned to ease viewport management.
 
 ### Options
 * Removed `onSelect` option; suscribe to the `select` event.
+
+#### Old
+```js
+$('#element').calendar({
+    'onSelect': function () {...}
+});
+```
+
+#### New
+```js
+calendar.on('select', function () {...});
+```
+
 * Removed `onNextMonth` option; suscribe to the `nextmonth` event.
+
+#### Old
+```js
+$('#element').calendar({
+    'onNextMonth': function () {...}
+});
+```
+
+#### New
+```js
+calendar.on('nextmonth', function () {...});
+```
+
 * Removed `onPrevMonth` option; suscribe to the `prevmonth` event.
+
+#### Old
+```js
+$('#element').calendar({
+    'onPrevMonth': function () {...}
+});
+```
+
+#### New
+```js
+calendar.on('prevmonth', function () {...});
+```
+
 * Removed `onNextYear` option; suscribe to the `nextyear` event.
+
+#### Old
+```js
+$('#element').calendar({
+    'onNextYear': function () {...}
+});
+```
+
+#### New
+```js
+calendar.on('nextyear', function () {...});
+```
+
 * Removed `onPrevYear` option; suscribe to the `prevyear` event.
+
+#### Old
+```js
+$('#element').calendar({
+    'onPrevYear': function () {...}
+});
+```
+
+#### New
+```js
+calendar.on('prevyear', function () {...});
+```
 
 ### Properties
 * Removed `type` property; use `name`.

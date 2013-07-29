@@ -39,7 +39,7 @@
 
 ### Methods
 * Added `refresh()` method (standalone version).
-* Removed `position('refresh')` from [Popovers](#popover); use `refreshPosition()`.
+* Removed `position('refresh')` from [Popovers](//github.com/mercadolibre/chico/wiki/Upgrade-Guide#chpopover); use `refreshPosition()`.
 
 ### Example
 

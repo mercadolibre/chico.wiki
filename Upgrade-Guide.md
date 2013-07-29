@@ -405,14 +405,14 @@ $('.myForm').on('submit', function (event) {
 
 #### Old
 ```js
-form.on('validate',function () {
+form.on('validate', function () {
     // Some code here!
 });
 ```
 
 #### New
 ```js
-form.on('success',function (event) {
+form.on('success', function (event) {
     event.preventDefault();
 
     // Some code here!
@@ -423,14 +423,14 @@ form.on('success',function (event) {
 
 #### Old
 ```js
-form.on('error',function () {
+form.on('error', function () {
     // Some code here!
 });
 ```
 
 #### New
 ```js
-form.on('error',function (errors) {
+form.on('error', function (errors) {
     // Some code here!
 });
 ```

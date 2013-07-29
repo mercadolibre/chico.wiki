@@ -251,19 +251,19 @@ $.modal();
 ### Options
 * Removed `onShow` option; suscribe to the `show` event.
     ```js
-    $.layer().on('show', function () {});
+    $('#element').layer().on('show', function () {});
     ```
 * Removed `onHide` option; suscribe to the `hide` event.
     ```js
-    $.layer().on('hide', function () {});
+    $('#element').layer().on('hide', function () {});
     ```
 * Removed `onContentLoad` option; suscribe to the `contentdone` event.
     ```js
-    $.layer().on('contentdone', function () {});
+    $('#element').layer().on('contentdone', function () {});
     ```
 * Removed `onContentError` option; suscribe to the `contenterror` event.
     ```js
-    $.layer().on('contenterror', function () {});
+    $('#element').layer().on('contenterror', function () {});
     ```
 * Removed `classes` option; use `addClass`.
 * Removed `points` option; use `side` and `align`.
@@ -333,7 +333,7 @@ $('#element').layer({
 ### Events
 * Removed `contentLoad` event; use `contentdone`.
 * Removed `contentError` event; use `contenterror`.
-* Added `contentloading` event.
+* Added `contentwaiting` event.
 
 
 ## ch.Tabs

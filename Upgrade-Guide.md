@@ -30,7 +30,7 @@ Our APIs have been redesigned, following these goals:
 * [ch.Tabs](https://github.com/mercadolibre/chico/wiki/Upgrade-Guide#chtabs)
 * [ch.Menu](https://github.com/mercadolibre/chico/wiki/Upgrade-Guide#chmenu)
 * [ch.Form](https://github.com/mercadolibre/chico/wiki/Upgrade-Guide#chform)
-* [ch.Validation](https://github.com/mercadolibre/chico/wiki/Upgrade-Guide#chpopover)
+* [ch.Validation](https://github.com/mercadolibre/chico/wiki/Upgrade-Guide#chvalidation)
     * [ch.Custom](https://github.com/mercadolibre/chico/wiki/Upgrade-Guide#chcustom)
 
 

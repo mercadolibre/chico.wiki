@@ -599,7 +599,8 @@ $('#element').carousel({
 ```js
 $('#element').carousel({
     'async': 3, // Use 'addeditems' events to inject content into the new <li> elements
-    'limitPerPage': 2
+    'limitPerPage': 2,
+    'arrows': false
 });
 ```
 

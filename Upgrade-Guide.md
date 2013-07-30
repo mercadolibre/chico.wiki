@@ -1,4 +1,4 @@
-# Upgrading from 0.x.x to 1.0.
+# Upgrading from 0.13.x to 1.0.
 
 We wrote this guide to help you to upgrade from Chico UI 0.13.x to Chico UI 1.0.x. 
 

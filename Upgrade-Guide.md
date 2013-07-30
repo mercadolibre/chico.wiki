@@ -589,7 +589,7 @@ $('#element').carousel({
     'width': 300,
     'page': 2,
     'asyncData': ['First', 'Second', 'Third'],
-    'asyncRender: function (a) { return a + 'element'; },
+    'asyncRender': function (a) { return a + 'element'; },
     'maxItems': 2,
     'arrows': 'over'
 });

@@ -778,7 +778,7 @@ The `ch.Form` API has been redesigned to easy manipulation. Now, you have more c
 ![Old events](https://lh5.googleusercontent.com/2bM2FegyYstQw3XM0W6hLRG-8JBtHHwzdzZpnWLRkxDoLJTHvHHPF2LgceMnoEhfD8KR)
 
 #### New events timeline
-![New events](https://www.lucidchart.com/documents/download/51f7d3de-ceac-4ec0-9313-55490a004e18)
+![New events](https://lh5.googleusercontent.com/vIUa7tHk0s3ULr0RtAZlfMbsJpdODeUalb26TZ60pCy1O0USzsYj84xnu1dzVkoO89V6sMaF3CxZxzc)
 
 
 ## ch.Validation

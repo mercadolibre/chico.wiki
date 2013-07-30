@@ -776,10 +776,10 @@ The `ch.Form` API has been redesigned to easy manipulation. Now, you have more c
     ```
 
 #### Old events timeline
-![Old events](https://lh5.googleusercontent.com/2bM2FegyYstQw3XM0W6hLRG-8JBtHHwzdzZpnWLRkxDoLJTHvHHPF2LgceMnoEhfD8KR)
+![Old events](https://dl.dropboxusercontent.com/u/47812363/form_old_timeline.png)
 
 #### New events timeline
-![New events](https://www.dropbox.com/s/2b4xq6nqgduoyjs/form_new_timeline.png)
+![New events](https://dl.dropboxusercontent.com/u/47812363/form_new_timeline.png)
 
 
 ## ch.Validation

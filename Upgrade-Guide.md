@@ -779,6 +779,13 @@ The `ch.Form` API has been redesigned to easy manipulation. Now, you have more c
     form.on('error', function (errors) {...});
     ```
 
+#### Old
+![Old events](https://www.lucidchart.com/documents/download/51f7d125-af3c-4c64-b69c-1d940a008c7d)
+
+#### New
+![New events](https://www.lucidchart.com/documents/download/51f7d220-7edc-47d3-8625-70780a004e18)
+
+
 ## ch.Validation
 The `ch.Validation` API has been redesigned to easy manipulation. You can use validations interfaces: `ch.Custom`, `ch.Required`, `ch.String`, `ch.Email`, `ch.Url`, `ch.MaxLength`, `ch.MinLength`,  `ch.Number`,  `ch.Max`,  `ch.Min` and `ch.Price`.
 
@@ -813,7 +820,7 @@ The `ch.Validation` API has been redesigned to easy manipulation. You can use va
 * Removed `points` option; use `side` and `align`.
 * Removed `offset` option; use `offsetX` and `offsetY`.
 
-### Old
+#### Old
 ```js
 $('#element').validation({
     'condition': {
@@ -825,7 +832,7 @@ $('#element').validation({
 });
 ```
 
-### New
+#### New
 ```js
 $('#element').validation({
     'conditions': [

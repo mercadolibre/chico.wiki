@@ -9,6 +9,7 @@ Our APIs have been redesigned, following these goals:
 3. Add performance improvements.
 4. Be Modular.
 
+## Contents
 * [Core (ch)](https://github.com/mercadolibre/chico/wiki/Upgrade-Guide#core-ch)
 * [ch.Positioner](https://github.com/mercadolibre/chico/wiki/Upgrade-Guide#chpositioner)
 * [ch.Content](https://github.com/mercadolibre/chico/wiki/Upgrade-Guide#chcontent)

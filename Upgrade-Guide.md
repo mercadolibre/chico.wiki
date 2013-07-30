@@ -759,7 +759,6 @@ The `ch.Form` API has been redesigned to easy manipulation. Now, you have more c
         }
     });
     ```
-* Removed `beforeValidate` event.
 * Removed `afterValidate` event.
 * Removed `validate` event; use `success`.
     ```js
@@ -875,17 +874,13 @@ Now, you should give a name to your `custom` validations.
 #### Old
 ```js
 $('#element').custom(function (value) {
-
-        return value === 'Something';
-
-    }, 'This is a custom Validation!');
+    return value === 'Something';
+}, 'This is a custom Validation!');
 ```
 
 #### New
 ```js
 $('#element').custom('some-name', function (value) { 
-
-        return value === 'Something';
-
-    }, 'This is a custom Validation!');
+    return value === 'Something';
+}, 'This is a custom Validation!');
 ```

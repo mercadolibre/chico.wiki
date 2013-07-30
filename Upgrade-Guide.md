@@ -779,7 +779,7 @@ The `ch.Form` API has been redesigned to easy manipulation. Now, you have more c
 ![Old events](https://lh5.googleusercontent.com/2bM2FegyYstQw3XM0W6hLRG-8JBtHHwzdzZpnWLRkxDoLJTHvHHPF2LgceMnoEhfD8KR)
 
 #### New events timeline
-![New events](https://lh5.googleusercontent.com/vIUa7tHk0s3ULr0RtAZlfMbsJpdODeUalb26TZ60pCy1O0USzsYj84xnu1dzVkoO89V6sMaF3CxZxzc)
+![New events](https://www.dropbox.com/s/2b4xq6nqgduoyjs/form_new_timeline.png)
 
 
 ## ch.Validation

@@ -576,7 +576,12 @@ $('#element').dropdown({
     });
     ```
 * Removed `maxItems` option; use `limitPerPage`.
-* Updated `arrows:String` option; use `arrows:Boolean`.
+* Updated `arrows:String` option; use `arrows:Boolean`. Now, when there is no arrows, you should handle the mask margin with CSS:
+    ```js
+    .my-own-carousel .ch-carousel-mask {
+        margin: 0;
+    }
+    ```
 
 #### Old
 ```js
@@ -593,7 +598,7 @@ $('#element').carousel({
 #### New
 ```js
 $('#element').carousel({
-    'async': 3,
+    'async': 3, // Use 'addeditems' events to inject content into the new <li> elements
     'limitPerPage': 2
 });
 ```

@@ -738,16 +738,11 @@ The `ch.Form` API has been redesigned to easy manipulation. Now, you have more c
 * Added `disable()` method.
 
 ### Events
-* Removed `beforeSubmit` event.
-* Removed `afterSubmit` event.
-* Removed `submit` event.
-
+* Removed `beforeSubmit`, `afterSubmit` and `submit` events. Use native event:
     #### Old
     ```js
     form.on('beforeSubmit', function () {...});
-
     form.on('submit', function () {...});
-
     form.on('afterSubmit', function () {...});
     ```
 

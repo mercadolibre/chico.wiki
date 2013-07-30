@@ -775,7 +775,7 @@ The `ch.Form` API has been redesigned to easy manipulation. Now, you have more c
     ```
 
 #### Old events timeline
-![Old events](https://www.lucidchart.com/documents/download/51f7d87a-f5f4-47d1-a99c-27910a00507e)
+![Old events](https://lh5.googleusercontent.com/2bM2FegyYstQw3XM0W6hLRG-8JBtHHwzdzZpnWLRkxDoLJTHvHHPF2LgceMnoEhfD8KR)
 
 #### New events timeline
 ![New events](https://www.lucidchart.com/documents/download/51f7d3de-ceac-4ec0-9313-55490a004e18)

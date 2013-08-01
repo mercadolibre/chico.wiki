@@ -543,7 +543,7 @@ $('#element').dropdown({
 
 ### Options
 * Removed `page` option.
-* Removed `width` option; it's an adaptive widget, so set a width in CSS for the element that wraps the Carousel in your layout.
+* Removed `width` option; **it's an adaptive widget, so set a width in CSS for the element that wraps the Carousel in your layout**.
 * Removed `onNext` option; suscribe to the `next` event.
     ```js
     $('#element').carousel().on('next', function () {});
@@ -632,14 +632,18 @@ $('#element').carousel({
 
 ### Options
 * Removed `onSelect` option; suscribe to the `select` event.
-* Removed `onContentLoad` option; suscribe to the `contentdone` event.
-* Removed `onContentError` option; suscribe to the `contenterror` event.
-* Removed `selected` option; use `shown`.
     ```js
-    $('#element').tabs({
-        'shown': 2
-    });
+    tabs.on('select', function () {...});
     ```
+* Removed `onContentLoad` option; suscribe to the `contentdone` event.
+    ```js
+    tabs.on('contentdone', function () {...});
+    ```
+* Removed `onContentError` option; suscribe to the `contenterror` event.
+    ```js
+    tabs.on('contenterror', function () {...});
+    ```
+* Removed `selected` option.
 
 ### Properties
 * Removed `element` property; use `$container`.
@@ -670,12 +674,10 @@ $('#element').carousel({
 
 ### Options
 * Removed `onSelect` option; suscribe to the `select` event.
-* Removed `selected` option; use `shown`.
     ```js
-    $('#element').menu({
-        'shown': 2
-    });
+    menu.on('select', function () {...});
     ```
+* Removed `selected` option.
 
 ### Properties
 * Removed `element` property; use `$container`.

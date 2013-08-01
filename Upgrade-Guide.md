@@ -772,7 +772,7 @@ The `ch.Form` API has been redesigned to easy manipulation. Now, you have more c
     });
     ```
 * Removed `beforeValidate` event; use `beforevalidate`.
-* Added `error` event.
+* Updated `error` event; it now receives a collection with errors:
     ```js
     form.on('error', function (errors) {...});
     ```

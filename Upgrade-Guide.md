@@ -894,3 +894,72 @@ $('#element').custom('some-name', function (value) {
     return value === 'Something';
 }, 'This is a custom Validation!');
 ```
+
+# ch.AutoComplete
+## Options
+
+* Removed `url`.
+* Removed `content`.
+* Removed `suggestions`.
+* Removed `jsonpCallback`.
+* Removed `points` option; use `side` and `align`. 
+
+
+## Example
+### Old
+
+```js
+var ac = $('.example').autoComplete({
+	'url': 'http://www.chico-ui.com.ar/suggest?q=',
+	'jsonpCallback': 'autoComplete'
+});
+
+function autoComplete(data) {
+		ac.suggest(data);
+}
+```
+
+### New
+```
+var ac = $('.example').autoComplete();
+
+ac.on('typing', function (userInput) {
+    $.ajax({
+        'url': 'http://www.chico-ui.com.ar/suggest?q=' + userInput + '&callback=ac.suggest',
+        'dataType': 'jsonp',
+        'cache': false,
+        'global': true,
+        'context': window,
+        'jsonp': 'ac.suggest',
+        'crossDomain': true
+    });
+});
+```
+
+Example with the MercadoLibre API
+```js
+var mercadolibre = $('.autoComplete3').autoComplete();
+
+var parseMLAPIResults = function (results) {
+    var data = [];
+    results[2].suggested_queries.forEach(function (e, i) {
+        data.push(e.q);
+    });
+
+    mercadolibre.suggest(data);
+}
+
+mercadolibre.on('typing', function (userInput) {
+     $.ajax({
+         'url': 'http://suggestgz.mlapps.com/sites/MLA/autosuggest?q='+ userInput +'&v=1&callback=parseMLAPIResults',
+         'dataType': 'jsonp',
+         'cache': false,
+         'global': true,
+         'context': window,
+         'jsonp': 'parseMLAPIResults',
+         'crossDomain': true
+     });
+});
+```
+## Events 
+* Added `typing`

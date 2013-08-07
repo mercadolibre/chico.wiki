@@ -895,8 +895,8 @@ $('#element').custom('some-name', function (value) {
 }, 'This is a custom Validation!');
 ```
 
-# ch.AutoComplete
-## Options
+## ch.AutoComplete
+### Options
 
 * Removed `url`.
 * Removed `content`.
@@ -905,8 +905,8 @@ $('#element').custom('some-name', function (value) {
 * Removed `points` option; use `side` and `align`. 
 
 
-## Example
-### Old
+### Example
+#### Old
 
 ```js
 var ac = $('.example').autoComplete({
@@ -919,7 +919,7 @@ function autoComplete(data) {
 }
 ```
 
-### New
+#### New
 ```
 var ac = $('.example').autoComplete();
 
@@ -961,5 +961,5 @@ mercadolibre.on('typing', function (userInput) {
      });
 });
 ```
-## Events 
+### Events 
 * Added `typing`

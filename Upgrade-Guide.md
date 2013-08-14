@@ -696,7 +696,7 @@ $('#element').carousel({
 * Added `hide()` method.
 
 ## ch.Form
-The `ch.Form` API has been redesigned to easy manipulation. Now, you have more control on the submit event and you decide what do you want to do.
+The `ch.Form` API has been redesigned to easy manipulation. Now, you have more control on the submit event and you decide what you want to do.
 
 ### Options
 * Removed `beforeSubmit` option.

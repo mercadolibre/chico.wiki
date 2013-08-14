@@ -1,4 +1,4 @@
-# Upgrading from 0.13.x to 1.0.
+# Upgrading from 0.13.x to 1.0.x
 
 We wrote this guide to help you to upgrade from Chico UI 0.13.x to Chico UI 1.0.x. 
 
@@ -785,7 +785,9 @@ The `ch.Form` API has been redesigned to easy manipulation. Now, you have more c
 
 
 ## ch.Validation
-The `ch.Validation` API has been redesigned to easy manipulation. You can use validations interfaces: `ch.Custom`, `ch.Required`, `ch.String`, `ch.Email`, `ch.Url`, `ch.MaxLength`, `ch.MinLength`,  `ch.Number`,  `ch.Max`,  `ch.Min` and `ch.Price`.
+The `ch.Validation` API has been redesigned to easy manipulation. You can use validations interfaces: `ch.Custom`, `ch.Required`, `ch.String`, `ch.Email`, `ch.Url`, `ch.MaxLength`, `ch.MinLength`,  `ch.Number`,  `ch.Max` and `ch.Min`.
+
+* Removed `ch.Price` 
 
 ### Options
 * Removed `classes` option.

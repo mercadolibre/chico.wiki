@@ -647,7 +647,7 @@ $('#element').carousel({
 
 ### Properties
 * Removed `element` property; use `$container`.
-* Removed `children` collection; use `tab`.
+* Removed `children` collection; use `tabpanels`.
 * Removed `type` property; use `name`.
 * Added `$panel` property.
 * Added `$triggers` property.

@@ -203,7 +203,7 @@ The viewport has been redesigned to ease viewport management.
 * Removed `next()` method; use `nextMonth()` or `nextYear()` methods.
 * Removed `prev()` method; use `prevMonth()` or `prevYear()` methods.
 * Removed `trigger()` method; use `emit()`.
-* Added `listeners()` method.
+* Added `getListeners()` method.
 * Added `require()` method.
 * Added `destroy()` method.
 * Added `enable()` method.
@@ -224,7 +224,7 @@ The viewport has been redesigned to ease viewport management.
 
 ### Methods
 * Removed `trigger()` method; use `emit()`.
-* Added `listeners()` method.
+* Added `getListeners()` method.
 * Added `require()` method.
 * Added `destroy()` method.
 * Added `enable()` method.
@@ -242,6 +242,9 @@ The viewport has been redesigned to ease viewport management.
     ```
 * Removed `points` option; use `side` and `align`.
 * Removed `closable` option; use `hiddenby`.
+* Added `positioned` option.
+* Added `offsetX` option.
+* Added `offsetY` option.
 
     #### Old
     ```js
@@ -266,7 +269,9 @@ The viewport has been redesigned to ease viewport management.
 
 ### Methods
 * Removed `trigger()` method; use `emit()`.
-* Added `listeners()` method.
+* Removed `prev()` method; use `prevMonth()` or `prevYear()`.
+* Removed `next()` method; use `nextMonth()` or `nextYear()`.
+* Added `getListeners()` method.
 * Added `require()` method.
 * Added `destroy()` method.
 * Added `enable()` method.
@@ -275,9 +280,11 @@ The viewport has been redesigned to ease viewport management.
 ### Events
 * Added `show` event.
 * Added `hide` event.
-* Added `next` event.
-* Added `prev` event.
 * Added `reset` event.
+* Added `nextmonth` event.
+* Added `nextyear` event.
+* Added `prevmonth` event.
+* Added `prevyear` event.
 
 ## ch.Expandable
 
@@ -319,7 +326,7 @@ $('#element').expandable({
 ### Methods
 * Removed `isActive()` method; use `isShown()`.
 * Removed `trigger()` method; use `emit()`.
-* Added `listeners()` method.
+* Added `getListeners()` method.
 * Added `require()` method.
 * Added `destroy()` method.
 * Added `enable()` method.
@@ -428,7 +435,7 @@ $('#element').layer({
 * Added `enable()` method.
 * Added `destroy()` method.
 * Added `disable()` method.
-* Added `listeners()` method.
+* Added `getListeners()` method.
 * Added `require()` method.
 * Added `constructor()` method.
 
@@ -523,7 +530,7 @@ $('#element').dropdown({
 * Added `enable()` method.
 * Added `destroy()` method.
 * Added `disable()` method.
-* Added `listeners()` method.
+* Added `getListeners()` method.
 * Added `require()` method.
 * Added `constructor()` method.
 * Added `width` method.
@@ -619,7 +626,7 @@ $('#element').carousel({
 * Added `enable()` method.
 * Added `destroy()` method.
 * Added `disable()` method.
-* Added `listeners()` method.
+* Added `getListeners()` method.
 * Added `require()` method.
 * Added `constructor()` method.
 
@@ -656,7 +663,7 @@ $('#element').carousel({
 * Removed `isActive()` method; use `isShown()`.
 * Removed `trigger()` method; use `emit()`.
 * Removed `select()` method; use `show()`.
-* Added `listeners()` method.
+* Added `getListeners()` method.
 * Added `require()` method.
 * Added `destroy()` method.
 * Added `enable()` method.
@@ -687,7 +694,7 @@ $('#element').carousel({
 ### Methods
 * Removed `trigger()` method; use `emit()`.
 * Removed `select()` method; use `show()`.
-* Added `listeners()` method.
+* Added `getListeners()` method.
 * Added `require()` method.
 * Added `destroy()` method.
 * Added `enable()` method.
@@ -734,7 +741,7 @@ The `ch.Form` API has been redesigned to easy manipulation. Now, you have more c
 * Removed `submit()` method.
 * Removed `trigger()` method; use `emit()`.
 * Removed `isValidated()` method; use `hasError()`.
-* Added `listeners()` method.
+* Added `getListeners()` method.
 * Added `require()` method.
 * Added `destroy()` method.
 * Added `enable()` method.
@@ -867,7 +874,7 @@ $('#element').validation({
 * Removed `isActive()` method; use `isShown()`.
 * Removed `float.position()` method; use `bubble.refreshPosition()`.
 * Removed `trigger()` method; use `emit()`.
-* Added `listeners()` method.
+* Added `getListeners()` method.
 * Added `require()` method.
 * Added `destroy()` method.
 

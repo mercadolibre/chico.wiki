@@ -979,7 +979,7 @@ mercadolibre.on('typing', function (userInput) {
 
 ### Messages boxes
 
-To expand the messages boxes variety, now you have to include the icon by yourself and the CSS class name `ch-box-icon` the container:
+To expand the messages boxes variety, now you have to include the icon by yourself and the CSS class name `ch-box-icon` to the container:
 
 #### Example
 ##### Old

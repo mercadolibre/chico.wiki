@@ -32,8 +32,8 @@ Our APIs have been redesigned, following these goals:
 * [ch.Form](https://github.com/mercadolibre/chico/wiki/Upgrade-Guide#chform)
 * [ch.Validation](https://github.com/mercadolibre/chico/wiki/Upgrade-Guide#chvalidation)
     * [ch.Custom](https://github.com/mercadolibre/chico/wiki/Upgrade-Guide#chcustom)
-
-
+* [CSS](https://github.com/mercadolibre/chico/wiki/Upgrade-Guide#css)
+    * [Messages boxes](https://github.com/mercadolibre/chico/wiki/Upgrade-Guide#messagesboxes)
 
 
 
@@ -919,17 +919,17 @@ $('#element').custom('some-name', function (value) {
 
 ```js
 var ac = $('.example').autoComplete({
-	'url': 'http://www.chico-ui.com.ar/suggest?q=',
-	'jsonpCallback': 'autoComplete'
+    'url': 'http://www.chico-ui.com.ar/suggest?q=',
+    'jsonpCallback': 'autoComplete'
 });
 
 function autoComplete(data) {
-		ac.suggest(data);
+        ac.suggest(data);
 }
 ```
 
 #### New
-```
+```js
 var ac = $('.example').autoComplete();
 
 ac.on('typing', function (userInput) {
@@ -972,3 +972,22 @@ mercadolibre.on('typing', function (userInput) {
 ```
 ### Events 
 * Added `typing`
+
+
+
+## CSS
+
+### Messages boxes
+
+To expand the messages boxes variety, now you have to include the icon by yourself and the CSS class name `ch-box-icon` the container:
+
+#### Example
+##### Old
+```html
+<div class="ch-box-error">Oops, something wrong happened</div>
+```
+
+##### New
+```html
+<div class="ch-box-icon ch-box-error"><i class="ch-icon-remove-sign"></i>Oops, something wrong happened</div>
+```

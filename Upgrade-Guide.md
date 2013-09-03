@@ -33,7 +33,7 @@ Our APIs have been redesigned, following these goals:
 * [ch.Validation](https://github.com/mercadolibre/chico/wiki/Upgrade-Guide#chvalidation)
     * [ch.Custom](https://github.com/mercadolibre/chico/wiki/Upgrade-Guide#chcustom)
 * [CSS](https://github.com/mercadolibre/chico/wiki/Upgrade-Guide#css)
-    * [Messages boxes](https://github.com/mercadolibre/chico/wiki/Upgrade-Guide#messagesboxes)
+    * [Messages boxes](https://github.com/mercadolibre/chico/wiki/Upgrade-Guide#messages-boxes)
 
 
 

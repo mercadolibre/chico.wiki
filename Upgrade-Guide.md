@@ -377,7 +377,7 @@ $.modal();
 * Removed `classes` option; use `addClass`.
 * Removed `points` option; use `side` and `align`.
 * Removed `offset` option; use `offsetX` and `offsetY`.
-* Removed `event` option; use `shownby`.
+* Removed `event` option; use `shownby`. The options are: `shownby: 'pointertap'` (default), `shownby: 'pointerenter'` or `shownby: 'none'`
 * Removed `closable` option; use `hiddenby`.
 * Removed `closeButton` option; the Close button appears with `'hiddenby': 'button-only'` or `'hiddenby': 'all'` options.
 * Updated `fx:Boolean` option; use `fx:Boolean || String`.

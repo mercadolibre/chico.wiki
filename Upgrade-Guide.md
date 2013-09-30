@@ -377,7 +377,7 @@ $.modal();
 * Removed `classes` option; use `addClass`.
 * Removed `points` option; use `side` and `align`.
 * Removed `offset` option; use `offsetX` and `offsetY`.
-* Removed `event` option; use `shownby`. The options are: `shownby: 'pointertap'` (default), `shownby: 'pointerenter'` or `shownby: 'none'`
+* Removed `event` option; use `shownby`. The possible values are: `shownby: 'pointertap'` instead of `event: 'click'`  (default), `shownby: 'pointerenter'` instead of `event: 'hover'` or `shownby: 'none'`
 * Removed `closable` option; use `hiddenby`.
 * Removed `closeButton` option; the Close button appears with `'hiddenby': 'button-only'` or `'hiddenby': 'all'` options.
 * Updated `fx:Boolean` option; use `fx:Boolean || String`.
@@ -477,7 +477,7 @@ The Dropdown was redesigned to share most of its code (and its public API) with 
 * Updated `fx:Boolean` option; use `fx:Boolean || String`.
 * Added `addClass` option.
 * Added `offsetX` and `offsetY`.
-* Added `shownby` option.
+* Added `shownby` option. The possible values are: `shownby: 'pointertap'` (default), `shownby: 'pointerenter'` or `shownby: 'none'`
 * Added `hiddenby` option.
 * Added `skin` option. This replaces the old way of instantiate a Dropdown skin, where you added the CSS class `ch-dropdown-skin` to the main HTML element.
 * Added `shortcuts` option.

@@ -231,7 +231,7 @@ The viewport has been redesigned to ease viewport management.
 * Added `disable()` method.
 
 ### Events
-* Added `exceeded` event.
+* Added `exceed` event.
 
 ## ch.DatePicker
 
@@ -567,15 +567,15 @@ $('#element').dropdown({
     ```js
     $('#element').carousel().on('select', function () {});
     ```
-* Removed `onItemsAdded` option; suscribe to the `addeditems` event.
+* Removed `onItemsAdded` option; suscribe to the `itemsadd` event.
     ```js
-    $('#element').carousel().on('addeditems', function () {});
+    $('#element').carousel().on('itemsadd', function () {});
     ```
-* Removed `asyncData` and `asyncRender` options; use `async` option and `addeditems` event:
+* Removed `asyncData` and `asyncRender` options; use `async` option and `itemsadd` event:
     ```js
     $('#element').carousel({
         'async': 10
-    }).on('addeditems', function ($items) {
+    }).on('itemsadd', function ($items) {
         // Inject content into the added <li> elements
         $.each($items, function (i, e) {
             $(e).html('Content into one of newly inserted <li> elements.');
@@ -605,7 +605,7 @@ $('#element').carousel({
 #### New
 ```js
 $('#element').carousel({
-    'async': 3, // Use 'addeditems' events to inject content into the new <li> elements
+    'async': 3, // Use 'itemsadd' events to inject content into the new <li> elements
     'limitPerPage': 2,
     'arrows': false
 });
@@ -632,7 +632,7 @@ $('#element').carousel({
 
 ### Events
 * Removed `redraw` event; use `refresh`.
-* Removed `itemsAdded` event; use `addeditems`.
+* Removed `itemsAdded` event; use `itemsadd`.
 
 
 ## ch.Tabs
@@ -932,7 +932,7 @@ function autoComplete(data) {
 ```js
 var ac = $('.example').autoComplete();
 
-ac.on('typing', function (userInput) {
+ac.on('type', function (userInput) {
     $.ajax({
         'url': 'http://www.chico-ui.com.ar/suggest?q=' + userInput + '&callback=ac.suggest',
         'dataType': 'jsonp',
@@ -958,7 +958,7 @@ var parseMLAPIResults = function (results) {
     mercadolibre.suggest(data);
 }
 
-mercadolibre.on('typing', function (userInput) {
+mercadolibre.on('type', function (userInput) {
      $.ajax({
          'url': 'http://suggestgz.mlapps.com/sites/MLA/autosuggest?q='+ userInput +'&v=1&callback=parseMLAPIResults',
          'dataType': 'jsonp',
@@ -971,7 +971,7 @@ mercadolibre.on('typing', function (userInput) {
 });
 ```
 ### Events 
-* Added `typing`
+* Added `type`
 
 
 

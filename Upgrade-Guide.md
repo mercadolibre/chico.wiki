@@ -86,7 +86,7 @@ Our APIs have been redesigned, following these goals:
 
 #### Old
 ```js
-new ch.Positioner({
+ch.Positioner({
     'element': '#element',
     'context': '#context',
     'points': 'lt rt',

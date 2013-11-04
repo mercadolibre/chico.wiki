@@ -119,7 +119,6 @@ We updated the `content(options)` ability to `content(content, [options])`.
         ```js
         widget.content('Some plain text.');
         ```
-
     3. HTML Element.
         ```js
         var paragraph = document.createElement('p');
@@ -128,7 +127,6 @@ We updated the `content(options)` ability to `content(content, [options])`.
 
         widget.content(paragraph);
         ```
-
     4. Query Selector.
 
         #### Old

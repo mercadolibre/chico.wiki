@@ -5,7 +5,7 @@ We wrote this guide to help you to upgrade from Chico UI 0.13.x to Chico UI 1.0.
 Our APIs have been redesigned, following these goals:
 
 1. Reuse our code: Mobile + Desktop!
-2. Extend our widgets (using prototypal inheritance).
+2. Extend our components (using prototypal inheritance).
 3. Add performance improvements.
 4. Be Modular.
 
@@ -36,11 +36,6 @@ Our APIs have been redesigned, following these goals:
     * [Messages boxes](https://github.com/mercadolibre/chico/wiki/Upgrade-Guide#messages-boxes)
 
 
-
-
-
-
-
 ## Core (ch)
 * Removed `ch.cache` object.
 * Removed `ch.debug()` method.
@@ -48,6 +43,7 @@ Our APIs have been redesigned, following these goals:
 * Removed `ch.instances` collection.
 * Removed `ch.blink` method.
 * Removed `ch.keyboard`; use `ch.shortcuts`.
+* Removed `ch.Widget` class; use `ch.Component`.
 * Removed `ch.Controls` class.
 * Removed `ch.Floats` class; use `ch.Popover`.
 * Removed `ch.events`; use the followings properties: `ch.onchangelayout`, `ch.onkeybackspace`, `ch.onkeydownarrow`, `ch.onkeyenter`, `ch.onkeyesc`, `ch.onkeyinput`, `ch.onkeyleftarrow`, `ch.onkeyrightarrow`, `ch.onkeytab`, `ch.onkeyuparrow`, `ch.onpointerdown`, `ch.onpointerenter`, `ch.onpointerleave`, `ch.onpointermove`, `ch.onpointertap`, `ch.onpointerup`, `ch.onresize`, `ch.onscroll`
@@ -113,11 +109,11 @@ We updated the `content(options)` ability to `content(content, [options])`.
 * Added `content` parameter.
     1. AJAX.
         ```js
-        widget.content('http://www.some-url.com');
+        component.content('http://www.some-url.com');
         ```
     2. Plain text.
         ```js
-        widget.content('Some plain text.');
+        component.content('Some plain text.');
         ```
     3. HTML Element.
         ```js
@@ -125,22 +121,22 @@ We updated the `content(options)` ability to `content(content, [options])`.
 
         paragraph.innerHTML = 'Some text';
 
-        widget.content(paragraph);
+        component.content(paragraph);
         ```
     4. Query Selector.
 
         #### Old
         ```js
-        widget.content('#element');
+        component.content('#element');
         ```
         #### New
         ```js
-        widget.content($('#element'));
+        component.content($('#element'));
         ```
 * Added `options` (optional) parameter.
     ```js
     // Use only with AJAX content
-    widget.content('http://www.some-url.com',  {
+    component.content('http://www.some-url.com',  {
         'method': 'POST',
         'params': 'x-request=true',
         'cache': false,
@@ -348,11 +344,11 @@ $('#element').expandable({
 
 ## ch.Popover
 
-**Previously known as *ch.Floats*. It includes *ch.Layer*, *ch.Modal*, *ch.Tooltip*, *ch.Transition*, *ch.Zoom* and add the new widget *ch.Bubble* (used for validation errors).**
+**Previously known as *ch.Floats*. It includes *ch.Layer*, *ch.Modal*, *ch.Tooltip*, *ch.Transition*, *ch.Zoom* and add the new component *ch.Bubble* (used for validation errors).**
 
-The Floats were redesigned as Popover to be the basic unit of a dialog window. It can be instantiated as a generic widget too. Widgets that inherits from Popover, just adds specific functionality. For example, a Modal window shows and hides an underlay.
+The Floats were redesigned as Popover to be the basic unit of a dialog window. It can be instantiated as a generic component too. Components that inherits from Popover, just adds specific functionality. For example, a Modal window shows and hides an underlay.
 
-Popover also has the ability to be instantiated without the need of an existent element. It means you no longer need to create an element in memory (usually implemented with an `<a>` tag) to create a widget:
+Popover also has the ability to be instantiated without the need of an existent element. It means you no longer need to create an element in memory (usually implemented with an `<a>` tag) to create a component:
 
 #### Old way
 ```js
@@ -457,7 +453,7 @@ $('#element').layer({
 
 ## ch.Dropdown
 
-The Dropdown was redesigned to share most of its code (and its public API) with widgets with similar behavior. That's why now it's part of ch.Popover.
+The Dropdown was redesigned to share most of its code (and its public API) with components with similar behavior. That's why now it's part of ch.Popover.
 
 ### Options
 * Removed `open` option.
@@ -558,7 +554,7 @@ $('#element').dropdown({
 
 ### Options
 * Removed `page` option.
-* Removed `width` option; **it's an adaptive widget, so set a width in CSS for the element that wraps the Carousel in your layout**.
+* Removed `width` option; **it's an adaptive component, so set a width in CSS for the element that wraps the Carousel in your layout**.
 * Removed `onNext` option; suscribe to the `next` event.
     ```js
     $('#element').carousel().on('next', function () {});

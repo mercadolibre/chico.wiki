@@ -432,7 +432,7 @@ $('#element').layer({
 * Removed `closable()` method.
 * Removed `trigger()` method; use `emit()`.
 * Removed `isActive()` method; use `isShown()`.
-* Removed `position()` method; use `refreshPosition()`.
+* Removed `position()` method; use `refreshPosition()`. By using when the component is hidden, it will refresh the position. Using when the component is shown, it will reconfigure the position.
 * Updated `width(Number || String)` parameters; use `width(String)`.
 * Updated `height(Number || String)` parameters; use `height(String)`.
 * Added `init()` method.

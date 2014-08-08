@@ -16,7 +16,7 @@ Our APIs have been redesigned, following these goals:
 * [ch.Viewport](https://github.com/mercadolibre/chico/wiki/Upgrade-Guide#wiki-chviewport)
 * [ch.Calendar](https://github.com/mercadolibre/chico/wiki/Upgrade-Guide#wiki-chcalendar)
 * [ch.Countdown](https://github.com/mercadolibre/chico/wiki/Upgrade-Guide#wiki-chcountdown)
-* [ch.DatePicker](https://github.com/mercadolibre/chico/wiki/Upgrade-Guide#wiki-chdatepicker)
+* [ch.Datepicker](https://github.com/mercadolibre/chico/wiki/Upgrade-Guide#wiki-chdatepicker)
 * [ch.Expandable](https://github.com/mercadolibre/chico/wiki/Upgrade-Guide#wiki-chexpandable)
 * [ch.Popover](https://github.com/mercadolibre/chico/wiki/Upgrade-Guide#wiki-chpopover)
     * [ch.Bubble](https://github.com/mercadolibre/chico/wiki/Upgrade-Guide#wiki-chpopover)
@@ -237,12 +237,12 @@ The viewport has been redesigned to ease viewport management.
 ### Events
 * Added `exceed` event.
 
-## ch.DatePicker
+## ch.Datepicker
 
 ### Options
 * Removed `onSelect` option; suscribe to the `select` event.
     ```js
-    datePicker.on('select', function () {...});
+    datepicker.on('select', function () {...});
     ```
 * Removed `points` option; use `side` and `align`.
 * Removed `closable` option; use `hiddenby`.
@@ -252,14 +252,14 @@ The viewport has been redesigned to ease viewport management.
 
     #### Old
     ```js
-    $('#element').datePicker({
+    $('#element').datepicker({
         'closable': 'click',
         'points': 'lt lt'
     });
     ```
     #### New
     ```js
-    $('#element').datePicker({
+    $('#element').datepicker({
         'hiddenby': 'pointers-only',
         'side': 'bottom',
         'align': 'center'

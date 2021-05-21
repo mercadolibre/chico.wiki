@@ -10,3 +10,4 @@ So we had to find a way to unify the process and guarantee design pattern and us
 * [Issues](https://github.com/mercadolibre/chico/issues)
 * [Upgrade Guide](https://github.com/mercadolibre/chico/wiki/Upgrade-Guide)
 * [Upgrade Guide](TEST!!)
+* [TEST](TEST!!)
